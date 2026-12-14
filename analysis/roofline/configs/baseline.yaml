@@ -1,0 +1,32 @@
+# GEMM Roofline §2–5, §7.3 第 01 步。每行只统计一个输出块，覆盖全部 K。
+units:
+  work: MAC
+  time: cycle
+  traffic: B
+  throughput: MAC/cycle
+  bandwidth: B/cycle
+  capacity: KiB
+  bytes_per_KiB: 1024
+ara: {NrLanes: 4, VLEN_bit: 4096, ELEN_bit: 64, port_bit: 128}
+layout: {A: KxM, B: KxN, C: MxN, initial_C: zero}
+defaults:
+  scope: output_block
+  precision: FP16->FP32
+  input_B: 2
+  output_B: 4
+  D: 8
+  TE: 32
+  KMAX: 2
+  K_b: 32
+  utilization_pct: 80
+  copies_A: 2
+  copies_B: 2
+  copies_C: 2
+  extra_B: 0
+cases:
+  - {case_id: pk1, parent_case_id: null, M: 32, N: 32, K: 32, M_b: 32, N_b: 32, P_K: 1, strategy: A, ab_loads: 1}
+  - {case_id: pk2, parent_case_id: pk1, M: 32, N: 32, K: 32, M_b: 32, N_b: 32, P_K: 2, strategy: A, ab_loads: 1}
+  - {case_id: seg_a, parent_case_id: null, M: 32, N: 32, K: 64, M_b: 32, N_b: 32, P_K: 2, strategy: A, ab_loads: 1}
+  - {case_id: seg_b, parent_case_id: seg_a, M: 32, N: 32, K: 64, M_b: 32, N_b: 32, P_K: 2, strategy: B, ab_loads: 1}
+  - {case_id: reuse, parent_case_id: null, M: 1024, N: 1024, K: 256, M_b: 64, N_b: 64, P_K: 2, strategy: A, ab_loads: 1}
+  - {case_id: reload, parent_case_id: reuse, M: 1024, N: 1024, K: 256, M_b: 64, N_b: 64, P_K: 2, strategy: A, ab_loads: 2}

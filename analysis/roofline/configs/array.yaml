@@ -1,0 +1,15 @@
+# 第 02 步。除注明的单因素对照外，各场景共享整层、分块及驻留策略。
+layer: {M: 1024, N: 1024, K: 1024}
+block: {M_b: 32, N_b: 32, K_b: 32}
+strategy: A
+TE: 32
+D: [4, 8, 16, 32]
+P_K: [1, 2, 4]
+utilization_pct: [80, 100]
+# 主扫描 P_K <= KMAX。更大的 P_K 仅用于单指令 K 槽闲置对照。
+precisions:
+  FP16->FP32: {SEW: 16, KMAX: 2}
+  BF16->FP32: {SEW: 16, KMAX: 2}
+  INT8->INT32: {SEW: 8, KMAX: 4}
+  FP32->FP32: {SEW: 32, KMAX: 1}
+controls: {M: 1, K: 513, TE: 16}

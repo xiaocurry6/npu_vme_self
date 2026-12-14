@@ -1,0 +1,82 @@
+{
+  "run_id": "gemm_20261214_r01",
+  "step": "04",
+  "started": "2026-12-14T22:34:38+08:00",
+  "command": "python3 -m experiments.step04 --config configs/ara.yaml --run-id gemm_20261214_r01 --ara-root /home/robe/npu_vme/ara",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step04.py",
+    "exit_code": 0,
+    "summary": "22 passed in 3.29s"
+  },
+  "finished": "2026-12-14T22:34:46+08:00",
+  "input_sha256": {
+    "configs/ara.yaml": "d74f39b285f48cef7518d86b83dea3d27a6309aeefb7b67076fe8501f3bc6637",
+    "results/gemm_20261214_r01/02_manifest.json": "b041bbe878f87f891d1865662e3ae39c481b59e84f04677c040fbd31509f3c16",
+    "results/gemm_20261214_r01/02_config.yaml": "02de9762d809e737df1dc397454135037f54a46e5d7945125938f28ac443a258",
+    "results/gemm_20261214_r01/02_array.csv": "b974708e79c6dc5b3e762cc4e751116d99d8118b91dba79dc2dbc68ea543739d",
+    "results/gemm_20261214_r01/02_shapes.csv": "8fb1b69879edbe67ba673c5e0858c518aebe2c645829e9c76bfee7a17d5fb24f",
+    "results/gemm_20261214_r01/03_manifest.json": "188fb69a45e289416ce12795e890d39b44247544a75a504144e1e78686d64e25",
+    "results/gemm_20261214_r01/03_config.yaml": "99e0422b3fbf5dba7717aefb68bee362476aedbc188e67758ad4c9007ddb39f6",
+    "results/gemm_20261214_r01/03_dma.csv": "45fb0ca50cdb7e8838a5d6da0a00c3ba56611b8628a304000ba08f62f9cf4703",
+    "results/gemm_20261214_r01/03_blocks.csv": "1c2c8299eb2ea3f0225c830ce548f699701f4009dc2a2047d17f542275692901",
+    "results/gemm_20261214_r01/03_events.csv": "444c90260f0491503eb7c39de4425a97ba91471b9c959f87e829ab8407b900d7",
+    "results/gemm_20261214_r01/03_segments.csv": "50d5dbb21d19ecd93110ab685e307e0090b0f3fb02472ece0d8cc6b659c7c0dd",
+    "results/gemm_20261214_r01/03_buffers.csv": "ee6d864e6f4ed27b12cecf3b801a6bcb23a4f73145267b4adf37587bc437a88a",
+    "/home/robe/npu_vme/ara/config/4_lanes.mk": "30ddfd7087e3c5429235c24e6a02876874d33af6a8a6bd3e49131cd6028637bb",
+    "/home/robe/npu_vme/ara/hardware/include/ara_pkg.sv": "1db38551089ae654f7c0e20410ad05fc39a73a135d7d6d4344d7581ef14cff3d",
+    "/home/robe/npu_vme/ara/hardware/src/ara_soc.sv": "9a8f93948dbd0dc1b3da85eb907b60134480815fef0ebd25c885ceb07862b945",
+    "/home/robe/npu_vme/ara/hardware/tb/ara_tb_verilator.sv": "4bcccd002e61be7ab11661cb8152859e43d9e620c6eebab0e635f7ba75e6991a",
+    "/home/robe/npu_vme/ara/hardware/src/lane/lane.sv": "cb0925360bae95db890e373e91c15aa46a11608194c90a35dc983cfc29375ffd",
+    "/home/robe/npu_vme/ara/hardware/src/vlsu/addrgen.sv": "a2952c89a2ba381702494588db218ab9e49dea454ad64c852b5113de4f355099",
+    "/home/robe/npu_vme/ara/hardware/src/vlsu/vldu.sv": "a0e883faf3265d3d7be173e82cab3093811fa31542ab4439541edf471786b18a",
+    "/home/robe/npu_vme/ara/hardware/src/vlsu/vstu.sv": "e7b441face975c8ecafbcbc089dde02a440120ffcd3cbece152b10eca7d0ddd9",
+    "/home/robe/npu_vme/ara/hardware/src/lane/operand_requester.sv": "60ce9fbfa55069aa4f80d157599b6db37d2965f979bd469eb394c27d25152d95",
+    "/home/robe/npu_vme/ara/hardware/src/lane/vector_regfile.sv": "8fdd2f54bb3675e90816b25931944bf45b13ca58e1efa44fd958b9b872433f9d",
+    "models/traffic.py": "8c292dfa5482e59fce9d178979f17489e17b31ce2a8ab82b9e7bf2b42895a734",
+    "models/feed.py": "d51c0fa9b1518bd3a4ce547abdca2098e31dc727c316bb6899085f6a50c6fc7a",
+    "models/tiling.py": "244aaf6ba14a1767b8852f5526b4ea0d9dc21f4b18a2938c18813eab15dc808d",
+    "models/dma.py": "5056b2b20ca768db40b678a462e5912f927f7d4e146503f71a74385d342867c9",
+    "models/working_set.py": "30d5e0a9980a61bebe276e9e53bb7af240bff55b04a0362796192d7c7e4db376",
+    "experiments/step04.py": "ccc0fac4694c07be0460c0274f53559ffd5796dd9c9f442268adaff3af570538",
+    "experiments/step04_report.py": "1bdb6bedb44b29de837bc149b449d164158ee4f31720a35c8fe31be2051c3cc6",
+    "experiments/step04_report.md": "c8cc0a912076d60030df6e6d37da792137b1e40249b29fad70b8cfb783a815d9",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "tests/test_step04.py": "bcaae352bcd95529c8a132fe409cf0c2fd393061ae2939487697b232c379a83a",
+    "pyproject.toml": "b28e582ff367fda994aa62453848ce6bcc2f7ed57bd36d1e74622a4ebf879b53",
+    "../../plan/GEMM_Roofline分析计划.md": "be87e6a626454bbc17b504e57fb88d948543975cd0aee233a8cdd676c35f0d9b",
+    "../../note/Zvt矩阵扩展_spec阅读笔记.md": "9a9587df3136ccd839d32eedc18747ca72c79345188184b6ccb3d5b593a57655"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261214_r01/04_blocks.csv": "fcd382d0c6ed84749f7d67b3c5b29ba6f3cef51d75ef07ef46af8ba122e946ac",
+    "results/gemm_20261214_r01/04_config.yaml": "42d15365db3533004c24e4a272e6d446970e1ddb9723832912b699ff3fdf9f17",
+    "results/gemm_20261214_r01/04_intervals.csv": "0169dd942e7c85dfd41d4d78dbb03fbba44f5b39b9a2217ff68bd8ccc35fd7ac",
+    "results/gemm_20261214_r01/04_phases.csv": "d0abd25a1e9a1b1bafec38bdf953e3fbf62cb5a869bd8fdaa77b03e01af3cdf3",
+    "results/gemm_20261214_r01/04_tests.txt": "bfea5f2d038b06c6dd714faca5d78d5ae6b574a542a3f5d2d5f08a608462984d",
+    "results/gemm_20261214_r01/04_traffic.csv": "5795b75f201ba1cb1f352aa0230172e58b9d0f1d3fe6ae167e8c75f6bf8706b0",
+    "results/gemm_20261214_r01/04_windows.csv": "7b90c22439ee6159bbf31bf887f7e8dbe53b3831a13036cbdbb39fa66555fef7",
+    "figures/gemm_20261214_r01/04_traffic.png": "83d89d62192f574bd8944e0ce2625f653887bef40c2e19587ea232e6be32fa30",
+    "reports/gemm_20261214_r01/04_SPM读写与内部供数.md": "9ccbd657be3f4ae1fd7b81018f0f928cb42e4e03f587a302ac3702cddfbb1cdb"
+  },
+  "manifest": "results/gemm_20261214_r01/04_manifest.json",
+  "checks": {
+    "passed": true,
+    "rows": {
+      "traffic": 92,
+      "windows": 34286,
+      "intervals": 8912,
+      "blocks": 8230,
+      "phases": 188
+    },
+    "rtl_revision": "b40562d5fbe5dca5fa22e5c8c39cc73790543d15",
+    "window_sets": 16
+  }
+}

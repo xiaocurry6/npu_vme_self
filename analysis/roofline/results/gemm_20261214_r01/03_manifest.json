@@ -1,0 +1,69 @@
+{
+  "run_id": "gemm_20261214_r01",
+  "step": "03",
+  "started": "2026-12-14T22:13:26+08:00",
+  "command": "python3 -m experiments.step03 --config configs/dma.yaml --run-id gemm_20261214_r01",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step03.py",
+    "exit_code": 0,
+    "summary": "18 passed in 1.04s"
+  },
+  "finished": "2026-12-14T22:13:30+08:00",
+  "input_sha256": {
+    "configs/dma.yaml": "898785eb53e7ef812824f864bda0424930d2813e33a71dea8d5b151b4ebb6dba",
+    "results/gemm_20261214_r01/01_manifest.json": "60542f3d4af34679e76141a5dd0ad9d6fa7d084c8819664ec5fd5e1a110dffce",
+    "results/gemm_20261214_r01/01_config.yaml": "bdec7b8e542ea10f73fc603afada47b520fd5f1029862da2233e84bae74c78a3",
+    "results/gemm_20261214_r01/01_reference.csv": "a5d4bb816a4e28771b87b4aafc1ddb6a8077ddc33c72db4a3a58e6025b939b47",
+    "results/gemm_20261214_r01/02_manifest.json": "b041bbe878f87f891d1865662e3ae39c481b59e84f04677c040fbd31509f3c16",
+    "results/gemm_20261214_r01/02_config.yaml": "02de9762d809e737df1dc397454135037f54a46e5d7945125938f28ac443a258",
+    "results/gemm_20261214_r01/02_array.csv": "b974708e79c6dc5b3e762cc4e751116d99d8118b91dba79dc2dbc68ea543739d",
+    "results/gemm_20261214_r01/02_shapes.csv": "8fb1b69879edbe67ba673c5e0858c518aebe2c645829e9c76bfee7a17d5fb24f",
+    "models/config.py": "1839607316645c82c4d71a877afde0d7a72df094cc2a69e903c954b128e9626d",
+    "models/array.py": "42f8e0a75ac9e071f58de871a562509624a3baeb9031e88c11e80992667b1dde",
+    "models/tiling.py": "244aaf6ba14a1767b8852f5526b4ea0d9dc21f4b18a2938c18813eab15dc808d",
+    "models/dma.py": "5056b2b20ca768db40b678a462e5912f927f7d4e146503f71a74385d342867c9",
+    "models/working_set.py": "30d5e0a9980a61bebe276e9e53bb7af240bff55b04a0362796192d7c7e4db376",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "experiments/step03.py": "63562790fed5714c6b6ab39d29e50affaa7f1aa343642b68aaa98abc340eb232",
+    "experiments/step03_report.py": "534f448227dba5f091f4593b281e5c8a7db49cdd396461dc37eaa5af318f64cf",
+    "tests/test_step03.py": "2614fb3f5fb9cfef2e202e3bc362ba4a670db5f2593c292395d0ed97be2dd4dc",
+    "pyproject.toml": "b28e582ff367fda994aa62453848ce6bcc2f7ed57bd36d1e74622a4ebf879b53",
+    "../../plan/GEMM_Roofline分析计划.md": "be87e6a626454bbc17b504e57fb88d948543975cd0aee233a8cdd676c35f0d9b",
+    "../../plan/NPU_DMA设计要点.md": "afa4c35f8bcf1e181f2c22be6433da410306a515a2ad9dca6f2b72b60032e419"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261214_r01/03_blocks.csv": "1c2c8299eb2ea3f0225c830ce548f699701f4009dc2a2047d17f542275692901",
+    "results/gemm_20261214_r01/03_buffers.csv": "ee6d864e6f4ed27b12cecf3b801a6bcb23a4f73145267b4adf37587bc437a88a",
+    "results/gemm_20261214_r01/03_config.yaml": "99e0422b3fbf5dba7717aefb68bee362476aedbc188e67758ad4c9007ddb39f6",
+    "results/gemm_20261214_r01/03_dma.csv": "45fb0ca50cdb7e8838a5d6da0a00c3ba56611b8628a304000ba08f62f9cf4703",
+    "results/gemm_20261214_r01/03_events.csv": "444c90260f0491503eb7c39de4425a97ba91471b9c959f87e829ab8407b900d7",
+    "results/gemm_20261214_r01/03_regression.csv": "26e9d75d292da54165fd96d8f31375efe1c806abb40da308597fa326c20d3e0a",
+    "results/gemm_20261214_r01/03_segments.csv": "50d5dbb21d19ecd93110ab685e307e0090b0f3fb02472ece0d8cc6b659c7c0dd",
+    "results/gemm_20261214_r01/03_tests.txt": "d9a82479d6ea58ade6ce32e4f38361b69cb6c62dfc4d0037772d48b3e2f611bb",
+    "figures/gemm_20261214_r01/03_dma.png": "60edab950d3858cc7563f210c5628021ab31c3c2ab94c720fd603e05c20ae81b",
+    "reports/gemm_20261214_r01/03_DMA与工作集.md": "5fbf6f2b5a91f65505e99738dc36726fcba49460341eb67a2c3229e704582bd7"
+  },
+  "manifest": "results/gemm_20261214_r01/03_manifest.json",
+  "checks": {
+    "passed": true,
+    "rows": {
+      "dma": 23,
+      "events": 8547,
+      "segments": 4146,
+      "buffers": 8541,
+      "blocks": 4115,
+      "regression": 30
+    },
+    "budgets_checked": 16,
+    "mismatches": []
+  }
+}

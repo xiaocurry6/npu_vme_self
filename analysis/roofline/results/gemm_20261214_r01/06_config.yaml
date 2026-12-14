@@ -1,0 +1,112 @@
+capacity_KiB:
+- 64
+- 128
+- 256
+- 512
+word_bits:
+- 128
+- 64
+- 256
+ports:
+  1RW:
+    banks:
+    - 1
+    - 2
+    - 4
+    - 8
+    shared: 1
+    read: 0
+    write: 0
+  1R1W:
+    banks:
+    - 1
+    shared: 0
+    read: 1
+    write: 1
+assumptions:
+  read_latency_cycles: 1
+  byte_write_enable: true
+  allocation_words: 1
+  same_address_RW: unverified
+  distribution: ideal_balance
+  packing: full_words_lower_bound
+  sustained_rate: unverified
+  cycle_budget: step05_uniform_windows
+access_checks:
+- - 0
+  - 16
+- - 4
+  - 16
+- - 4
+  - 32
+- - 0
+  - 64
+run_id: gemm_20261214_r01
+upstream:
+  layer:
+  - 1024
+  - 1024
+  - 1024
+  precision: FP16->FP32
+  units:
+    work: MAC
+    time: cycle
+    traffic: B
+    throughput: MAC/cycle
+    bandwidth: B/cycle
+    capacity: KiB
+    bytes_per_KiB: 1024
+  layout:
+    A: KxM
+    B: KxN
+    C: MxN
+    initial_C: zero
+  assumptions:
+    order: MN
+    spm_mode: reuse
+    vrf_mode: local
+    spm_ceiling_B_per_cycle: 256
+    single_C_window: serial_group_transfers
+    extra_B: 0
+    extra_register_base: 16
+  windows:
+    spm_modes:
+    - reuse
+    - reload
+    vrf_modes:
+    - local
+    - broadcast
+    group_tiles:
+    - 2
+    - 2
+    source_bases:
+    - 8
+    - 9
+    - 10
+    - 11
+    ticks_per_segment: 8
+    store_fraction_of_group: 0.5
+    restore_fraction_of_group: 0.5
+    ref_D: 8
+    ref_P_K: 2
+    ref_utilization_pct: 80
+    dma_request_B: 16
+    matrix_memory: shared_ara_port
+    tile_C_path: direct
+    vstart: 0
+    row_alignment_B: 16
+    per_direction_requests_per_cycle: 1
+    vrf_slice_policy: independent_full_lane_words
+  rtl:
+    revision: b40562d5fbe5dca5fa22e5c8c39cc73790543d15
+    NrLanes: 4
+    VLEN_bit: 4096
+    ELEN_bit: 64
+    port_bit: 128
+    vrf_registers: 32
+    banks_per_lane: 8
+    ports_per_bank: 1
+    read_valid_delay: 1
+    load_result_queue_depth: 2
+    max_beats: 256
+    page_B: 4096

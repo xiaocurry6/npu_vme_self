@@ -1,0 +1,59 @@
+{
+  "run_id": "gemm_20261214_r01",
+  "step": "06",
+  "started": "2026-12-14T23:11:12+08:00",
+  "command": "python3 -m experiments.step06 --config configs/sram.yaml --run-id gemm_20261214_r01",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step06.py",
+    "exit_code": 0,
+    "summary": "14 passed in 6.10s"
+  },
+  "finished": "2026-12-14T23:11:25+08:00",
+  "input_sha256": {
+    "configs/sram.yaml": "4e512e4c5db58ddaabf43832aa47c8526342b04fb729b246c6ee27c5a8fe2a38",
+    "results/gemm_20261214_r01/05_manifest.json": "eabcb5d30b1810efd4039e07196b1d6952c9b341455178ceb95d4df737099a85",
+    "results/gemm_20261214_r01/05_config.yaml": "ac312e1ca2187af450ca3daba04fb26e9e1d5b32080d35e0dc449f8b1ca882de",
+    "results/gemm_20261214_r01/05_shortlist.csv": "48711929d7e816a7f9b2acab3972ca76debf9bd20aea2e01005b3ef8eb4866ee",
+    "results/gemm_20261214_r01/05_windows.csv": "945d07835860d91f0422425d3d11547382b92d4e66ec896aa8bcf7e59b84028f",
+    "results/gemm_20261214_r01/05_profiles.csv": "472f24493f3445b9c4c3a3139f2eb6725deaae6e4a541f35f8e8039a2af9615e",
+    "models/sram.py": "2b04eda9305b6b0996bb429fcbcc6b873b3a2fe2cd8a2b1f42bca3d43755d02a",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "experiments/step06.py": "74839a8f5c7cf439c37b8e5796f6ba87b13f525f2799b98bfd34493452ad78cf",
+    "experiments/step06_report.py": "03eba51c6390c1751de5967c8124f1790bd49ca18d21b01f8695d9cf09f3a48e",
+    "tests/test_step06.py": "6ad1f853818f7b0bb5c01f31d70877fc1fcf65dbbbb9496dab6fbfab5215a2a4",
+    "pyproject.toml": "b28e582ff367fda994aa62453848ce6bcc2f7ed57bd36d1e74622a4ebf879b53",
+    "../../plan/GEMM_Roofline分析计划.md": "be87e6a626454bbc17b504e57fb88d948543975cd0aee233a8cdd676c35f0d9b"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261214_r01/06_access.csv": "be968bcb4324af075519a6818c6a96ecba523fd70b9805db9eff1f0eb0ab9fd3",
+    "results/gemm_20261214_r01/06_candidates.csv": "ae2c202ec557d3623cad1080991b7b261d95e879f8f30b9cb54fd7f434bf91eb",
+    "results/gemm_20261214_r01/06_config.yaml": "415ef65cb99a7ca18802ead29c002229f0cce91338edbe95cc9b3462b3b8edb2",
+    "results/gemm_20261214_r01/06_sram.csv": "4499c91adb831c062acac9ef9c179f700d7f884e8699151d4c4c19d0bbc3efea",
+    "results/gemm_20261214_r01/06_tests.txt": "e713a169e0c3a604a4448538e472ab0507a67469bca9e48de4435d49a948820e",
+    "results/gemm_20261214_r01/06_windows.csv": "85605b376c69e63df632542e992184fc2a506bcaef9151d26730e206702e76d0",
+    "figures/gemm_20261214_r01/06_sram.png": "85369e5bb38890bdb28c1b64cbde32f5c8d1b00dce6e0ef2800538004fa035d7",
+    "reports/gemm_20261214_r01/06_SRAM组织初筛.md": "b0fbc33e34883a0368dafd67f5b091b4cc0d19c3d52da5ea8a5a9a3b7af518cb"
+  },
+  "manifest": "results/gemm_20261214_r01/06_manifest.json",
+  "checks": {
+    "passed": true,
+    "points": 335,
+    "cases": 323,
+    "rows": {
+      "sram": 5025,
+      "windows": 32715,
+      "candidates": 1676,
+      "access": 48
+    },
+    "eligible": 2803
+  }
+}

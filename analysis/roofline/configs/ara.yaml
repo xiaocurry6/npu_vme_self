@@ -1,0 +1,39 @@
+rtl:
+  revision: b40562d5fbe5dca5fa22e5c8c39cc73790543d15
+  NrLanes: 4
+  VLEN_bit: 4096
+  ELEN_bit: 64
+  port_bit: 128
+  vrf_registers: 32
+  banks_per_lane: 8
+  ports_per_bank: 1
+  read_valid_delay: 1
+  load_result_queue_depth: 2
+  max_beats: 256
+  page_B: 4096
+assumptions:
+  spm_modes: [reuse, reload]
+  vrf_modes: [local, broadcast]
+  group_tiles: [2, 2]
+  source_bases: [8, 9, 10, 11]
+  # All epochs in the supplied traces have equal work. Ticks are analytical ratios.
+  ticks_per_segment: 8
+  store_fraction_of_group: 0.5
+  restore_fraction_of_group: 0.5
+  ref_D: 8
+  ref_P_K: 2
+  ref_utilization_pct: 80
+  dma_request_B: 16
+  matrix_memory: shared_ara_port
+  tile_C_path: direct
+  vstart: 0
+  row_alignment_B: 16
+  per_direction_requests_per_cycle: 1
+  vrf_slice_policy: independent_full_lane_words
+to_calibrate:
+  - Ara sustained load and store rates and direction switching
+  - VLDU occupancy, per-lane grants and final writeback latency
+  - VSTU operand stalls, response ordering and visibility to DMA
+  - VME issue, partial-sum and final-store readiness
+  - DMA request granularity, overlap and actual deadlines
+  - VRF bank contention, VME priority, buffering and lane bypass

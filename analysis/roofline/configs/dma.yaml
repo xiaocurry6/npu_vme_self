@@ -1,0 +1,20 @@
+# 第 03 步。尺寸顺序 M,N,K。所有实验使用 32 位输出、全双缓冲。
+precision: FP16->FP32
+block: [64, 64, 64]
+# 小例沿用第 01 步的 D、P_K=2 和 80% 目标。
+controls:
+  cross:
+    layer: [64, 64, 64]
+    block: [32, 32, 32]
+    variants:
+      - {id: mn, strategy: A, order: MN, keep: none}
+      - {id: keep_a, parent: mn, strategy: A, order: MN, keep: A}
+      - {id: nm, parent: mn, strategy: A, order: NM, keep: none}
+      - {id: keep_b, parent: nm, strategy: A, order: NM, keep: B}
+  grouped:
+    layer: [128, 128, 64]
+    block: [128, 128, 32]
+    variants:
+      - {id: b_panel, strategy: B, order: MN, keep: none}
+      - {id: c_reload, parent: b_panel, strategy: C, order: MN, keep: none}
+      - {id: c_keep, parent: c_reload, strategy: C, order: MN, keep: AB}

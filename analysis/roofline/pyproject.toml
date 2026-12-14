@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vme-gemm-roofline"
+version = "0.1.0"
+description = "Single-tile VME GEMM regression cases"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6,<7", "matplotlib>=3.7,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=7,<10"]
+
+# Run in the source tree so the experiment, fixtures and plan stay together.
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 100

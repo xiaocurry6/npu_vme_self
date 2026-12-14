@@ -1,0 +1,63 @@
+layer:
+  M: 1024
+  N: 1024
+  K: 1024
+block:
+  M_b: 32
+  N_b: 32
+  K_b: 32
+strategy: A
+TE: 32
+D:
+- 4
+- 8
+- 16
+- 32
+P_K:
+- 1
+- 2
+- 4
+utilization_pct:
+- 80
+- 100
+precisions:
+  FP16->FP32:
+    SEW: 16
+    KMAX: 2
+  BF16->FP32:
+    SEW: 16
+    KMAX: 2
+  INT8->INT32:
+    SEW: 8
+    KMAX: 4
+  FP32->FP32:
+    SEW: 32
+    KMAX: 1
+controls:
+  M: 1
+  K: 513
+  TE: 16
+inherited:
+  ara:
+    NrLanes: 4
+    VLEN_bit: 4096
+    ELEN_bit: 64
+    port_bit: 128
+  units:
+    work: MAC
+    time: cycle
+    traffic: B
+    throughput: MAC/cycle
+    bandwidth: B/cycle
+    capacity: KiB
+    bytes_per_KiB: 1024
+  layout:
+    A: KxM
+    B: KxN
+    C: MxN
+    initial_C: zero
+  buffers:
+    copies_A: 2
+    copies_B: 2
+    copies_C: 2
+    extra_B: 0

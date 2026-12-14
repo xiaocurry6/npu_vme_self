@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="932" viewBox="0 0 1140 932">
+<title>FP16 tiling and aggregate DMA demand at 80% peak</title>
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse"><path stroke="#d7dfe5" d="M-2 2L2 -2M0 8L8 0M6 10L10 6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17364a">
+<text x="42" y="46" fill="#17364a" font-size="29" font-weight="700" text-anchor="start">DMA demand by output block</text>
+<text x="42" y="78" fill="#17364a" font-size="17" font-weight="400" text-anchor="start">FP16 → FP32   /   1024³   /   D = 8   /   P_K = 2   /   80% target   /   TE = 32   /   K_b = 64</text>
+<text x="42" y="106" fill="#17364a" font-size="16" font-weight="400" text-anchor="start">Full double buffering   /   512 KiB SPM   /   8 B/cycle DMA   /   Ara load and store ≤ 16 B/cycle each</text>
+<rect x="42" y="130" width="30" height="18" rx="3" fill="#125e64" stroke="#b1c5ce"/>
+<text x="82" y="145" fill="#17364a" font-size="14" font-weight="400" text-anchor="start">≤ 4</text>
+<rect x="181" y="130" width="30" height="18" rx="3" fill="#28847f" stroke="#b1c5ce"/>
+<text x="221" y="145" fill="#17364a" font-size="14" font-weight="400" text-anchor="start">4 – 6</text>
+<rect x="320" y="130" width="30" height="18" rx="3" fill="#a2d9cd" stroke="#b1c5ce"/>
+<text x="360" y="145" fill="#17364a" font-size="14" font-weight="400" text-anchor="start">6 – 8</text>
+<rect x="459" y="130" width="30" height="18" rx="3" fill="url(#h)" stroke="#b1c5ce"/>
+<text x="499" y="145" fill="#17364a" font-size="14" font-weight="400" text-anchor="start">Rejected</text>
+<text x="630" y="145" fill="#17364a" font-size="15" font-weight="700" text-anchor="start">Cell = DMA B/cycle    ·    Rows M_b ↓    ·    Columns N_b →</text>
+<text x="42" y="195" fill="#17364a" font-size="19" font-weight="700" text-anchor="start">A    Resident output</text>
+<text x="155" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">32</text>
+<text x="266" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">64</text>
+<text x="377" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">128</text>
+<text x="488" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">256</text>
+<text x="84" y="271" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">32</text>
+<g><title>s003152  M_b=32 N_b=32  dma</title><rect x="101" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">13.2</text>
+<text x="154" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s014672  M_b=32 N_b=64  dma</title><rect x="212" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="265" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="265" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s026192  M_b=32 N_b=128  dma</title><rect x="323" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="376" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="376" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s037712  M_b=32 N_b=256  residency</title><rect x="434" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="487" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<text x="84" y="334" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">64</text>
+<g><title>s049232  M_b=64 N_b=32  dma</title><rect x="101" y="299" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="325" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="154" y="345" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s060752  M_b=64 N_b=64  average pass</title><rect x="212" y="299" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="265" y="334" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s072272  M_b=64 N_b=128  residency</title><rect x="323" y="299" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="376" y="325" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="376" y="345" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s083792  M_b=64 N_b=256  residency</title><rect x="434" y="299" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="325" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="487" y="345" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<text x="84" y="397" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">128</text>
+<g><title>s095312  M_b=128 N_b=32  dma</title><rect x="101" y="362" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="388" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="154" y="408" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s106832  M_b=128 N_b=64  residency</title><rect x="212" y="362" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="265" y="388" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="265" y="408" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s118352  M_b=128 N_b=128  residency</title><rect x="323" y="362" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="376" y="388" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="376" y="408" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s129872  M_b=128 N_b=256  residency</title><rect x="434" y="362" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="388" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="487" y="408" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<text x="84" y="460" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">256</text>
+<g><title>s141392  M_b=256 N_b=32  residency</title><rect x="101" y="425" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="451" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="154" y="471" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s152912  M_b=256 N_b=64  residency</title><rect x="212" y="425" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="265" y="451" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="265" y="471" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s164432  M_b=256 N_b=128  residency</title><rect x="323" y="425" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="376" y="451" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="376" y="471" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<g><title>s175952  M_b=256 N_b=256  residency</title><rect x="434" y="425" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="451" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">—</text>
+<text x="487" y="471" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">T</text>
+<text x="597" y="195" fill="#17364a" font-size="19" font-weight="700" text-anchor="start">B    Spill between K segments</text>
+<text x="710" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">32</text>
+<text x="821" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">64</text>
+<text x="932" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">128</text>
+<text x="1043" y="227" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">256</text>
+<text x="639" y="271" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">32</text>
+<g><title>s003344  M_b=32 N_b=32  ara_load|dma</title><rect x="656" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">13.2</text>
+<text x="709" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">L + D</text>
+<g><title>s014864  M_b=32 N_b=64  dma</title><rect x="767" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="820" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="820" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s026384  M_b=32 N_b=128  dma</title><rect x="878" y="236" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="931" y="262" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="931" y="282" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s037904  M_b=32 N_b=256  average pass</title><rect x="989" y="236" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="1042" y="271" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">7.6</text>
+<text x="639" y="334" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">64</text>
+<g><title>s049424  M_b=64 N_b=32  dma</title><rect x="656" y="299" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="325" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="709" y="345" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s060944  M_b=64 N_b=64  average pass</title><rect x="767" y="299" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="820" y="334" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s072464  M_b=64 N_b=128  average pass</title><rect x="878" y="299" width="106" height="58" fill="#28847f" rx="5"/></g>
+<text x="931" y="334" fill="white" font-size="18" font-weight="700" text-anchor="middle">5.2</text>
+<g><title>s083984  M_b=64 N_b=256  average pass</title><rect x="989" y="299" width="106" height="58" fill="#28847f" rx="5"/></g>
+<text x="1042" y="334" fill="white" font-size="18" font-weight="700" text-anchor="middle">4.4</text>
+<text x="639" y="397" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">128</text>
+<g><title>s095504  M_b=128 N_b=32  dma</title><rect x="656" y="362" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="388" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="709" y="408" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s107024  M_b=128 N_b=64  average pass</title><rect x="767" y="362" width="106" height="58" fill="#28847f" rx="5"/></g>
+<text x="820" y="397" fill="white" font-size="18" font-weight="700" text-anchor="middle">5.2</text>
+<g><title>s118544  M_b=128 N_b=128  average pass</title><rect x="878" y="362" width="106" height="58" fill="#125e64" rx="5"/></g>
+<text x="931" y="397" fill="white" font-size="18" font-weight="700" text-anchor="middle">3.6</text>
+<g><title>s130064  M_b=128 N_b=256  average pass</title><rect x="989" y="362" width="106" height="58" fill="#125e64" rx="5"/></g>
+<text x="1042" y="397" fill="white" font-size="18" font-weight="700" text-anchor="middle">2.8</text>
+<text x="639" y="460" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">256</text>
+<g><title>s141584  M_b=256 N_b=32  average pass</title><rect x="656" y="425" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="709" y="460" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">7.6</text>
+<g><title>s153104  M_b=256 N_b=64  average pass</title><rect x="767" y="425" width="106" height="58" fill="#28847f" rx="5"/></g>
+<text x="820" y="460" fill="white" font-size="18" font-weight="700" text-anchor="middle">4.4</text>
+<g><title>s164624  M_b=256 N_b=128  average pass</title><rect x="878" y="425" width="106" height="58" fill="#125e64" rx="5"/></g>
+<text x="931" y="460" fill="white" font-size="18" font-weight="700" text-anchor="middle">2.8</text>
+<g><title>s176144  M_b=256 N_b=256  capacity</title><rect x="989" y="425" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="1042" y="451" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="1042" y="471" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="42" y="536" fill="#17364a" font-size="19" font-weight="700" text-anchor="start">C    Reload inputs per group</text>
+<text x="155" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">32</text>
+<text x="266" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">64</text>
+<text x="377" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">128</text>
+<text x="488" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">256</text>
+<text x="84" y="612" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">32</text>
+<g><title>s003536  M_b=32 N_b=32  dma</title><rect x="101" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">13.2</text>
+<text x="154" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s015056  M_b=32 N_b=64  dma</title><rect x="212" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="265" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="265" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s026576  M_b=32 N_b=128  dma</title><rect x="323" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="376" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="376" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s038096  M_b=32 N_b=256  dma</title><rect x="434" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="487" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<text x="84" y="675" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">64</text>
+<g><title>s049616  M_b=64 N_b=32  dma</title><rect x="101" y="640" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="666" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="154" y="686" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s061136  M_b=64 N_b=64  average pass</title><rect x="212" y="640" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="265" y="675" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s072656  M_b=64 N_b=128  average pass</title><rect x="323" y="640" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="376" y="675" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s084176  M_b=64 N_b=256  average pass</title><rect x="434" y="640" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="487" y="675" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<text x="84" y="738" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">128</text>
+<g><title>s095696  M_b=128 N_b=32  dma</title><rect x="101" y="703" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="729" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="154" y="749" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s107216  M_b=128 N_b=64  average pass</title><rect x="212" y="703" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="265" y="738" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s118736  M_b=128 N_b=128  average pass</title><rect x="323" y="703" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="376" y="738" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s130256  M_b=128 N_b=256  average pass</title><rect x="434" y="703" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="487" y="738" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<text x="84" y="801" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">256</text>
+<g><title>s141776  M_b=256 N_b=32  dma</title><rect x="101" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="154" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="154" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s153296  M_b=256 N_b=64  average pass</title><rect x="212" y="766" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="265" y="801" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s164816  M_b=256 N_b=128  average pass</title><rect x="323" y="766" width="106" height="58" fill="#a2d9cd" rx="5"/></g>
+<text x="376" y="801" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<g><title>s176336  M_b=256 N_b=256  capacity</title><rect x="434" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="487" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<text x="487" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="597" y="536" fill="#17364a" font-size="19" font-weight="700" text-anchor="start">C    Retain complete A/B panels</text>
+<text x="710" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">32</text>
+<text x="821" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">64</text>
+<text x="932" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">128</text>
+<text x="1043" y="568" fill="#17364a" font-size="14" font-weight="700" text-anchor="middle">256</text>
+<text x="639" y="612" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">32</text>
+<g><title>s003728  M_b=32 N_b=32  dma</title><rect x="656" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">13.2</text>
+<text x="709" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s015248  M_b=32 N_b=64  dma</title><rect x="767" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="820" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="820" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s026768  M_b=32 N_b=128  dma|capacity</title><rect x="878" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="931" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="931" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D + S</text>
+<g><title>s038288  M_b=32 N_b=256  capacity</title><rect x="989" y="577" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="1042" y="603" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">7.6</text>
+<text x="1042" y="623" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="639" y="675" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">64</text>
+<g><title>s049808  M_b=64 N_b=32  dma</title><rect x="656" y="640" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="666" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<text x="709" y="686" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D</text>
+<g><title>s061328  M_b=64 N_b=64  capacity</title><rect x="767" y="640" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="820" y="666" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">6.8</text>
+<text x="820" y="686" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s072848  M_b=64 N_b=128  capacity</title><rect x="878" y="640" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="931" y="666" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">5.2</text>
+<text x="931" y="686" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s084368  M_b=64 N_b=256  capacity</title><rect x="989" y="640" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="1042" y="666" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">4.4</text>
+<text x="1042" y="686" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="639" y="738" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">128</text>
+<g><title>s095888  M_b=128 N_b=32  dma|capacity</title><rect x="656" y="703" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="729" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">8.4</text>
+<text x="709" y="749" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">D + S</text>
+<g><title>s107408  M_b=128 N_b=64  capacity</title><rect x="767" y="703" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="820" y="729" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">5.2</text>
+<text x="820" y="749" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s118928  M_b=128 N_b=128  capacity</title><rect x="878" y="703" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="931" y="729" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">3.6</text>
+<text x="931" y="749" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s130448  M_b=128 N_b=256  capacity</title><rect x="989" y="703" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="1042" y="729" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">2.8</text>
+<text x="1042" y="749" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="639" y="801" fill="#17364a" font-size="14" font-weight="700" text-anchor="end">256</text>
+<g><title>s141968  M_b=256 N_b=32  capacity</title><rect x="656" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="709" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">7.6</text>
+<text x="709" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s153488  M_b=256 N_b=64  capacity</title><rect x="767" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="820" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">4.4</text>
+<text x="820" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s165008  M_b=256 N_b=128  capacity</title><rect x="878" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="931" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">2.8</text>
+<text x="931" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<g><title>s176528  M_b=256 N_b=256  capacity</title><rect x="989" y="766" width="106" height="58" fill="url(#h)" rx="5"/></g>
+<text x="1042" y="792" fill="#17364a" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="1042" y="812" fill="#9a3926" font-size="13" font-weight="700" text-anchor="middle">S</text>
+<text x="42" y="880" fill="#17364a" font-size="15" font-weight="700" text-anchor="start">Rejected cells     T  exceeds four resident tiles      S  over capacity      D  DMA over budget      L  Ara load over budget</text>
+<text x="42" y="909" fill="#17364a" font-size="14" font-weight="400" text-anchor="start">Average necessary conditions only. Hover a cell for its scan ID. A dash indicates no legal resident mapping.</text>
+</g></svg>

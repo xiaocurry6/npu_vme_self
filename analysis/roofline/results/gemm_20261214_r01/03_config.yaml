@@ -1,0 +1,118 @@
+precision: FP16->FP32
+block:
+- 64
+- 64
+- 64
+controls:
+  cross:
+    layer:
+    - 64
+    - 64
+    - 64
+    block:
+    - 32
+    - 32
+    - 32
+    variants:
+    - id: mn
+      strategy: A
+      order: MN
+      keep: none
+    - id: keep_a
+      parent: mn
+      strategy: A
+      order: MN
+      keep: A
+    - id: nm
+      parent: mn
+      strategy: A
+      order: NM
+      keep: none
+    - id: keep_b
+      parent: nm
+      strategy: A
+      order: NM
+      keep: B
+  grouped:
+    layer:
+    - 128
+    - 128
+    - 64
+    block:
+    - 128
+    - 128
+    - 32
+    variants:
+    - id: b_panel
+      strategy: B
+      order: MN
+      keep: none
+    - id: c_reload
+      parent: b_panel
+      strategy: C
+      order: MN
+      keep: none
+    - id: c_keep
+      parent: c_reload
+      strategy: C
+      order: MN
+      keep: AB
+logical_model:
+  group_tiles_C:
+  - 2
+  - 2
+  input_prefetch_segments: 1
+  C_release: after_next_block_final_segment
+  last_C_drain_segments: 1
+  interval: '[alloc_epoch, release_epoch)'
+inherited:
+  ara:
+    NrLanes: 4
+    VLEN_bit: 4096
+    ELEN_bit: 64
+    port_bit: 128
+  layout:
+    A: KxM
+    B: KxN
+    C: MxN
+    initial_C: zero
+  units:
+    work: MAC
+    time: cycle
+    traffic: B
+    throughput: MAC/cycle
+    bandwidth: B/cycle
+    capacity: KiB
+    bytes_per_KiB: 1024
+  layer:
+    M: 1024
+    N: 1024
+    K: 1024
+  TE: 32
+  KMAX: 2
+  input_B: 2
+  output_B: 4
+  buffers:
+    copies_A: 2
+    copies_B: 2
+    copies_C: 2
+    extra_B: 0
+  main:
+    strategy: A
+    order: MN
+    keep: none
+    D:
+    - 4
+    - 8
+    - 16
+    - 32
+    P_K:
+    - 1
+    - 2
+    utilization_pct:
+    - 80
+    - 100
+  small:
+    D: 8
+    P_K: 2
+    utilization_pct: 80

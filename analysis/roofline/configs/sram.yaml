@@ -1,0 +1,21 @@
+# 第 06 步只在第 05 步选定的等容量档内比较。第一档为主比较字长。
+capacity_KiB: [64, 128, 256, 512]
+word_bits: [128, 64, 256]
+ports:
+  1RW: {banks: [1, 2, 4, 8], shared: 1, read: 0, write: 0}
+  1R1W: {banks: [1], shared: 0, read: 1, write: 1}
+assumptions:
+  read_latency_cycles: 1
+  byte_write_enable: true
+  allocation_words: 1
+  same_address_RW: unverified
+  distribution: ideal_balance
+  packing: full_words_lower_bound
+  sustained_rate: unverified
+  cycle_budget: step05_uniform_windows
+# 非地址映射的单请求校验，字内偏移与载荷均按 B 计。
+access_checks:
+  - [0, 16]
+  - [4, 16]
+  - [4, 32]
+  - [0, 64]

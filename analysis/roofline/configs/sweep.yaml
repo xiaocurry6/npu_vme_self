@@ -1,0 +1,23 @@
+# §7.3 第 05 步，独立输出块，沿用 03 主场景。
+layer: [1024, 1024, 1024]
+precision: FP16->FP32
+D: [4, 8, 16, 32]
+P_K: [1, 2]
+utilization_pct: [80, 100]
+M_b: [32, 64, 128, 256]
+N_b: [32, 64, 128, 256]
+K_b: [32, 64, 128, 256, full]
+TE: [16, 32, 64]
+strategies: [[A, none], [B, none], [C, none], [C, AB]]
+copies: [[1, 1, 1], [2, 2, 1], [2, 2, 2]]
+dma_B_per_cycle: [8, 12, 16, 32]
+capacity_KiB: [64, 128, 256, 512]
+assumptions:
+  order: MN
+  spm_mode: reuse
+  vrf_mode: local
+  # §2.3 和 §6.1 最大聚合满字上限，仅用作乐观外界，不选择 Bank 组织。
+  spm_ceiling_B_per_cycle: 256
+  single_C_window: serial_group_transfers
+  extra_B: 0
+  extra_register_base: 16
