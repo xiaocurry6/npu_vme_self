@@ -1,0 +1,71 @@
+base_run_id: gemm_20261214_r01
+archive_revision: a616a4a933b7e924feec5b469a66191f57c640fb
+layers:
+- - 1024
+  - 1024
+  - 1024
+- - 1024
+  - 1024
+  - 256
+precision: FP16->FP32
+D:
+- 8
+- 16
+P_K:
+- 1
+- 2
+targets_pct:
+- 80
+- 100
+NrLanes: 4
+VLEN_bit: 4096
+vlsu:
+  width_bit: 128
+  request_B: 16
+  efficiency_pct:
+  - 70
+  - 85
+  - 100
+dma:
+  request_B_by_width:
+    128: 16
+    256: 32
+    512: 64
+  efficiency_pct:
+  - 50
+  - 65
+  - 80
+  - 90
+controls:
+  two:
+    base_case_id: two_concurrent_banks
+    K_b: 128
+    banks: 2
+    B_offset_B: 16
+  four:
+    base_case_id: square_FP16_8_2
+    K_b: 64
+    banks: 4
+    B_offset_B: 0
+fixed:
+  M_b: 64
+  N_b: 64
+  TE: 32
+  strategy: A
+  copies: '222'
+  capacity_KiB: 128
+  word_bits: 128
+  port: 1RW
+  layout: striped
+  vrf_mode: local
+  spm_mode: reuse
+p1_review: missing
+old_timing:
+  cycles: '9179168'
+  startup_cycles: '4096'
+  steady: '35840'
+  store_cycles: '262144'
+  drain_cycles: '2048'
+  deadline_misses: '4'
+  max_segment_late: '3104.0'
+run_id: gemm_20261215_r02

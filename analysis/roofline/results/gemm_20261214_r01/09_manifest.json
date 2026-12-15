@@ -1,0 +1,69 @@
+{
+  "run_id": "gemm_20261214_r01",
+  "step": "09",
+  "started": "2026-12-15T16:09:26+08:00",
+  "command": "python3 -m experiments.step09 --config configs/scenarios.yaml --run-id gemm_20261214_r01",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step09.py",
+    "exit_code": 0,
+    "summary": "4 passed in 0.59s"
+  },
+  "finished": "2026-12-15T16:10:21+08:00",
+  "input_sha256": {
+    "configs/scenarios.yaml": "fd327b6194efe481fb514809745ba2f44e469470e7407e931c6470d161186772",
+    "results/gemm_20261214_r01/02_manifest.json": "b041bbe878f87f891d1865662e3ae39c481b59e84f04677c040fbd31509f3c16",
+    "results/gemm_20261214_r01/02_config.yaml": "02de9762d809e737df1dc397454135037f54a46e5d7945125938f28ac443a258",
+    "results/gemm_20261214_r01/03_manifest.json": "188fb69a45e289416ce12795e890d39b44247544a75a504144e1e78686d64e25",
+    "results/gemm_20261214_r01/03_config.yaml": "99e0422b3fbf5dba7717aefb68bee362476aedbc188e67758ad4c9007ddb39f6",
+    "results/gemm_20261214_r01/04_manifest.json": "6e985fa4f4acf2aecf8743fecc0992d6a5a438d4b7e919bb7d89e2dd5e4678b9",
+    "results/gemm_20261214_r01/04_config.yaml": "42d15365db3533004c24e4a272e6d446970e1ddb9723832912b699ff3fdf9f17",
+    "results/gemm_20261214_r01/05_manifest.json": "eabcb5d30b1810efd4039e07196b1d6952c9b341455178ceb95d4df737099a85",
+    "results/gemm_20261214_r01/05_config.yaml": "ac312e1ca2187af450ca3daba04fb26e9e1d5b32080d35e0dc449f8b1ca882de",
+    "results/gemm_20261214_r01/06_manifest.json": "d8beff86a46f4bf2bdbbddf17d8db479f4c17e70145d1df4e3a3a084c10d9766",
+    "results/gemm_20261214_r01/06_config.yaml": "415ef65cb99a7ca18802ead29c002229f0cce91338edbe95cc9b3462b3b8edb2",
+    "results/gemm_20261214_r01/07_manifest.json": "9b81e2330c55cba48e548043f9cd3a728f046bd8a192bf98d52f1571fbde4937",
+    "results/gemm_20261214_r01/07_config.yaml": "8f34df5dc02fc8397d8ec99be10260808a2422ff9f55756ed604bfc21169d521",
+    "results/gemm_20261214_r01/08_manifest.json": "8dc4f30573aaa6fcfcab3af54ad4c7a73054cfaf3b76b6f5faf47732a79232b4",
+    "results/gemm_20261214_r01/08_config.yaml": "9b18874f97fc605aa5ae3c0638e143ab906c6ab423a96cc207e11ba99b4031e4",
+    "results/gemm_20261214_r01/08_timing.csv": "f3859982540f55ccfb37569a98af16df36b0e24c923263d1b93755fdcc9aa419",
+    "models/layout.py": "2f606d560204115cd5259fc6522af9a17c3cbc18882d19e7699af4ccd5d940ca",
+    "models/array.py": "42f8e0a75ac9e071f58de871a562509624a3baeb9031e88c11e80992667b1dde",
+    "models/dma.py": "5056b2b20ca768db40b678a462e5912f927f7d4e146503f71a74385d342867c9",
+    "models/tiling.py": "244aaf6ba14a1767b8852f5526b4ea0d9dc21f4b18a2938c18813eab15dc808d",
+    "models/feed.py": "d51c0fa9b1518bd3a4ce547abdca2098e31dc727c316bb6899085f6a50c6fc7a",
+    "simulator/requests.py": "2a72c3b45a64121af257739764a5cd63c3fdbffedfcdde348e573a806ea7a456",
+    "simulator/banks.py": "01b367d8e95ee75d53747845864239d17033f86777ac782e5b053d08d073e16e",
+    "simulator/engine.py": "431b51147dcfcea924fb30bcf998733891ca8b3760a4c3b0a76db31a5d11685c",
+    "simulator/sensitivity.py": "836c58f580801a3f92221f55014ce6ae10e16d0d5c996213fdfabd13245eab5d",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "experiments/step09.py": "d032a4c3c349cc5ae0577a211ea3016cb47a7b0cf6fb2ba44bf956aaf0da2783",
+    "experiments/plots.py": "4ff94155d1b596894ef2f1672a9c7f91da1b546122c786f40cb34c1e57f262fb",
+    "tests/test_step09.py": "d41c3686cfaa6e743663b18475aae68af736fd6f3fc700f3a999004db44f81e6",
+    "../../plan/GEMM_Roofline分析计划.md": "be87e6a626454bbc17b504e57fb88d948543975cd0aee233a8cdd676c35f0d9b",
+    "pyproject.toml": "b28e582ff367fda994aa62453848ce6bcc2f7ed57bd36d1e74622a4ebf879b53"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261214_r01/09_config.yaml": "d135c1c94d11309817d3328be1d9178f2457f35b0702a64429e963f1165a683a",
+    "results/gemm_20261214_r01/09_coverage.csv": "5bcb833cf8924298ab75336c74733e198f3009913f4f2e1cd0f76d8ca85fc33c",
+    "results/gemm_20261214_r01/09_sensitivity.csv": "f035c119af8d04189102283ec6ce411dd2760a94b83539f25eb45d4a33922abe",
+    "results/gemm_20261214_r01/09_tests.txt": "0d16a77e1e864d97e14ae2195796d95b327c649378aaefbb2afbd3fd17b71aa7",
+    "figures/gemm_20261214_r01/09_sensitivity.svg": "1cc2c172c94095e471decdb9ab0cb25907cba4c700e92624f9c8113853ef7de6",
+    "reports/gemm_20261214_r01/09_边界与敏感性.md": "44a0d05346e0625053bdea6231239d33fd9df66a78ecdf78fbfd419df422963a"
+  },
+  "manifest": "results/gemm_20261214_r01/09_manifest.json",
+  "checks": {
+    "passed": true,
+    "rows": 284,
+    "coverage": 28,
+    "violations": 0
+  }
+}

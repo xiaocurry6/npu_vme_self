@@ -1,6 +1,6 @@
 # 单 Tile VME · GEMM Roofline
 
-本目录已实现 [分析计划](../../plan/GEMM_Roofline分析计划.md) §7.3 第 01–06 步。第 01 步基准覆盖 32³ 的 K 并行度、32 × 32 × 64 的部分和与 §4.4 的 64 × 64 输出块输入复用。所有带宽均为解析需求，未测硬件吞吐。
+本目录已实现 [分析计划](../../plan/GEMM_Roofline分析计划.md) §7.3 第一轮 01–10 和 §7.4 第二轮 11–15。第 01 步基准覆盖 32³ 的 K 并行度、32 × 32 × 64 的部分和与 §4.4 的 64 × 64 输出块输入复用。第 01–07 步为手算和解析估算，第 08、09 步包含 Python 周期模拟，未测硬件吞吐。
 
 本轮 `gemm_20261214_r01` 第 01 步的 [报告](reports/gemm_20261214_r01/01_基准算例.md)、[图表](figures/gemm_20261214_r01/01_reference.png)、[回归数据](results/gemm_20261214_r01/01_reference.csv)、[K 段计数](results/gemm_20261214_r01/01_segments.csv) 和 [运行记录](results/gemm_20261214_r01/01_manifest.json) 可直接查阅。
 
@@ -13,6 +13,16 @@
 第 05 步对 FP16 主场景做容量与带宽双向筛选。可查阅 [报告](reports/gemm_20261214_r01/05_分块与容量选择.md)、[热力图](figures/gemm_20261214_r01/05_tiling_heatmap.svg)、[边界表](results/gemm_20261214_r01/05_bounds.csv)、[候选表](results/gemm_20261214_r01/05_shortlist.csv) 和 [运行记录](results/gemm_20261214_r01/05_manifest.json)。
 
 第 06 步在相同总容量下比较单端口多 Bank 和单 Bank 对照。可查阅 [报告](reports/gemm_20261214_r01/06_SRAM组织初筛.md)、[图表](figures/gemm_20261214_r01/06_sram.png)、[组织结果](results/gemm_20261214_r01/06_sram.csv)、[交接候选](results/gemm_20261214_r01/06_candidates.csv)和[运行记录](results/gemm_20261214_r01/06_manifest.json)。
+
+第 07 步为第 06 步候选生成静态地址并复核逐 Bank 容量。可查阅 [报告](reports/gemm_20261214_r01/07_Bank映射与容量复核.md)、[图表](figures/gemm_20261214_r01/07_layout.png)、[布局表](results/gemm_20261214_r01/07_layout.csv)、[逐 Bank 记录](results/gemm_20261214_r01/07_bank_usage.csv)及[运行记录](results/gemm_20261214_r01/07_manifest.json)。
+
+第 08 步按实际槽地址模拟仲裁和缓冲交接。可查阅 [报告](reports/gemm_20261214_r01/08_冲突与双缓冲时序.md)、[时间线](figures/gemm_20261214_r01/08_timeline.svg)、[整层结果](results/gemm_20261214_r01/08_timing.csv)及[抽样轨迹](results/gemm_20261214_r01/08_trace.csv)。
+
+第 09 步的[报告](reports/gemm_20261214_r01/09_边界与敏感性.md)、[图表](figures/gemm_20261214_r01/09_sensitivity.svg)、[整层对照](results/gemm_20261214_r01/09_sensitivity.csv)和[覆盖表](results/gemm_20261214_r01/09_coverage.csv)汇总不同精度、边界形状和单因素变化。
+
+第 10 步的[结论与选型](reports/gemm_20261214_r01/10_结论与选型.md)汇总[整层结果](results/gemm_20261214_r01/10_summary.csv)、[SRAM 组织](results/gemm_20261214_r01/10_sram.csv)、[分层 Roofline](figures/gemm_20261214_r01/10_roofline.svg)与[容量带宽边界](figures/gemm_20261214_r01/10_capacity_bandwidth.svg)。
+
+第二轮 `gemm_20261215_r02` 的 [P1 选型报告](reports/gemm_20261215_r02/15_架构与参数选型.md)、[方阵对照图](figures/gemm_20261215_r02/15_tradeoffs.svg)、[完整参数与结果](results/gemm_20261215_r02/15_summary.csv)和[覆盖表](results/gemm_20261215_r02/15_coverage.csv)可直接查看。时序达标按 FP16 主场景整层 80% 判断，逐段期限请另看 hard_deadlines。
 
 ## 环境与复现
 
@@ -101,6 +111,69 @@ ROOFLINE_RUN_ID=gemm_20261214_r01 python3 -m pytest -q tests/test_step06.py
 python3 -m experiments.step06 --config configs/sram.yaml --run-id "${RUN_ID}"
 ```
 
+### 第 07 步
+
+[入口](experiments/step07.py) 读取同轮 01 手算、03 存活规则、05 分块与窗口、06 组织候选，按 [配置](configs/layout.yaml) 生成整层分配记录。[布局模型](models/layout.py) 计算槽基址、物理字行、额外占用和共享端口的静态访问需求。[测试](tests/test_step07.py) 检查地址、存活峰值、逐 Bank 越界和字访问守恒。
+
+```bash
+# 只读复核本轮各表
+ROOFLINE_RUN_ID=gemm_20261214_r01 python3 -m pytest -q tests/test_step07.py
+
+# RUN_ID 为已完成第 06 步且尚未写入第 07 步的轮次
+python3 -m experiments.step07 --config configs/layout.yaml --run-id "${RUN_ID}"
+```
+
+### 第 08 步
+
+[入口](experiments/step08.py) 根据[时序配置](configs/timing.yaml)选择同轮第 07 步地址。按 label、mode 配对 no_conflict 为 True 和 False 的整层记录。后者的 parent_case_id 指向前者。完整事件只保留在内存中，轨迹是集中访问反例的部分字请求，不能用来还原整层计数。
+
+```bash
+# 本轮已有结果
+ROOFLINE_RUN_ID=gemm_20261214_r01 python3 -m pytest -q tests/test_step08.py
+# 已有同一套第 04–07 步输入且尚无第 08 步结果的轮次
+python3 -m experiments.step08 --config configs/timing.yaml --run-id "${RUN_ID}"
+```
+
+### 第 09 步
+
+[入口](experiments/step09.py)读取 [场景](configs/scenarios.yaml)和第 02–08 步输入。每条 case_id 对应一次整层模拟。axis=base 表示基准，其他行以 parent_case_id 关联基准。delta_cycles 是当前周期减去基准周期，speedup 为基准周期除以当前周期。roof、mac_per_cycle 和 headroom 均为 MAC/周期。未写入逐拍轨迹。
+
+```bash
+# 复核已保存结果
+ROOFLINE_RUN_ID=gemm_20261214_r01 python3 -m pytest -q tests/test_step09.py
+# 使用已有相同前序输入且尚无第 09 步结果的编号
+python3 -m experiments.step09 --config configs/scenarios.yaml --run-id "${RUN_ID}"
+```
+
+### 第 10 步
+
+[入口](experiments/step10.py)校验同轮 01–09 清单，读取既有结果并生成报告。固定 09 方阵基线按 80% 和 100% 分列，另收录 08 方阵并发对照和 07 单 Bank 溢出样例。两表按 case_id 一一关联，step 与 parent_case_id 指向原表。带宽为 B/周期，利用率和冲突率为比例，shortfall_pp 为百分点。空值表示缺少对应测量。
+
+```bash
+# 只读复核本轮
+ROOFLINE_RUN_ID=gemm_20261214_r01 python3 -m pytest -q tests/test_step10.py
+# RUN_ID 指向同配置、已完成 01–09 且尚无 10 产物的轮次
+python3 -m experiments.step10 --run-id "${RUN_ID}"
+```
+
+### 第二轮 11–15
+
+执行顺序为 [11 带宽](experiments/step11.py) → [12 分块](experiments/step12.py) → [13 SPM](experiments/step13.py) → [14 AXI](experiments/step14.py) → [15 综合对比](experiments/step15.py)。全程使用同一个第二轮编号，第一轮编号固定为 `gemm_20261214_r01`。第 11 步核对第一轮存档，需保留 Git 历史。第 14 步从 [互联配置](configs/interconnect.yaml) 中的 ara_src 读取 RTL。第 15 步使用 [选型配置](configs/selection.yaml) 与 14 的有效参数。复跑新一轮时，先在这两份配置中填写一致的新 run_id，保留旧目录。
+
+```bash
+# 本轮只读复核
+ROOFLINE_RUN_ID=gemm_20261215_r02 python3 -m pytest -q tests/test_step{11,12,13,14,15}.py
+
+# 只生成第 15 步时，RUN_ID 对应已完成 11–14 且尚无 15 产物的轮次
+python3 -m experiments.step15 --run-id "${RUN_ID}" --workers 7
+```
+
+第 15 步在每档独立比较 6 个分块，覆盖 5 个负载。210 条 FP16 组合先按容量排除 60 条，另加 3 条控制与 7 条精度复核，共 160 条时序记录。只有相同全局条带映射下容量增加且地址与请求不变时才共享时序。未写逐周期中间文件。用 run_id 和 case_id 关联 §8.1 与 §8.3 的视图。按 best 过滤每档各负载的优选分块，固定块取 group=fixed。比较分母由 comparison_id 给出。
+
+**主选的证据范围**　M3_square_4_FP16 以第 11 步 two_k1024_d16p1_v100_e90_w512 的同阵列对照为起点。第 12 步 t05862 → j13668 与第 13 步 p0169 是 K_b=32、4×128 bit 的分块和端口对照。第 12 步 t06150 记录主选 K_b=128 分块。第 14 步 x016 给出同一 T2、DMA 与 DDR 均为 256 bit 的互联控制，但计算配置为 8×8/2。第 15 步独立运行 M3_square_4_FP16 的完整组合，未将不同配置拼成一条时序。该点 256 KiB 全部占满，单 Bank 为 65536 B，无偏移和填充余量。
+
+**逐步可复核的样本**　备选 R 对应 j07902 → p0055 → x016，失败点 F 对应 j30102 → p0208 → x023。由 step11_id 和 step12_scan 回溯带宽与几何。step13_id 和 step14_id 仅为有直接时序回放的点填写。两个样本都核对周期、超期段、CPU 分位数和载荷。原始清单按各次执行时的代码生成，后续步骤扩展了共用模拟器。历史复核使用旧产物哈希与对应阶段的回归测试。
+
 ## 产物
 
 | 路径，其中 R 为 run_id | 内容 |
@@ -136,6 +209,33 @@ python3 -m experiments.step06 --config configs/sram.yaml --run-id "${RUN_ID}"
 | `results/R/06_sram.csv`、`06_candidates.csv` | 5,025 个容量与组织组合，1,676 个交接候选 |
 | `results/R/06_windows.csv`、`06_access.csv` | 32,715 条分组窗口记录和 48 条独立访存校验 |
 | `figures/R/06_sram.png`、`reports/R/06_SRAM组织初筛.md` | 端口通过数、窗口余量、等峰值比较及局限 |
+| `results/R/07_config.yaml`、`07_tests.txt`、`07_manifest.json` | 生效配置、测试输出、输入和产物摘要 |
+| `results/R/07_layout.csv`、`07_bank_usage.csv` | 13,520 条布局决策及 39,982 条逐 Bank 记录 |
+| `results/R/07_slots.csv`、`07_lifetimes.csv`、`07_events.csv` | 固定槽地址、整层存活区间、窗口请求矩形 |
+| `results/R/07_reference.csv`、`07_stride.csv` | §4.4 Ping/Pong 双块对照及 §6.2 行首探针 |
+| `figures/R/07_layout.png`、`reports/R/07_Bank映射与容量复核.md` | 布局对照、静态容量与逐 Bank 压力 |
+| `results/R/08_config.yaml`、`08_tests.txt`、`08_manifest.json` | 配置、校验及输入输出摘要 |
+| `results/R/08_timing.csv`、`08_trace.csv` | 成对时间线的整层结果与代表字请求 |
+| `figures/R/08_timeline.svg`、`reports/R/08_冲突与双缓冲时序.md` | 启动、交接、等待与吞吐对照 |
+| `results/R/09_config.yaml`、`09_tests.txt`、`09_manifest.json` | 参数、测试及摘要 |
+| `results/R/09_sensitivity.csv`、`09_coverage.csv` | 284 项整层评估和 28 组覆盖统计 |
+| `figures/R/09_sensitivity.svg`、`reports/R/09_边界与敏感性.md` | 同峰值对照及敏感性结果 |
+| `results/R/10_config.yaml`、`10_tests.txt`、`10_manifest.json` | 选取范围、测试、命令和哈希 |
+| `results/R/10_summary.csv`、`10_sram.csv` | 整层需求、上界、缺口、组织与交接 |
+| `figures/R/10_roofline.svg`、`10_capacity_bandwidth.svg` | 分层上界和双向解析边界 |
+| `reports/R/10_结论与选型.md` | P1 建议、备选与淘汰依据 |
+
+### 第二轮产物索引
+
+下列路径中 R 为 `gemm_20261215_r02`。每步的生效配置、测试和命令清单位于 `results/R/NN_config.yaml`、`NN_tests.txt` 和 `NN_manifest.json`。
+
+| 步骤 | results/R 下的结果 | 图表与报告 |
+|---|---|---|
+| 11 | `11_bandwidth.csv` | [带宽图](figures/gemm_20261215_r02/11_bottlenecks.svg) · [非对称访存](reports/gemm_20261215_r02/11_非对称访存带宽.md) |
+| 12 | `12_scan.csv`、`12_shortlist.csv`、`12_windows.csv` | [容量图](figures/gemm_20261215_r02/12_tiling.svg) · [阵列与分块](reports/gemm_20261215_r02/12_阵列与分块联合选型.md) |
+| 13 | `13_layout.csv`、`13_timing.csv`、`13_trace.csv` | [时间线](figures/gemm_20261215_r02/13_timeline.svg) · [Bank 与双缓冲](reports/gemm_20261215_r02/13_SPM并发与双缓冲.md) |
+| 14 | `14_topologies.csv`、`14_arbitration.csv`、`14_trace.csv` | [吞吐与延迟](figures/gemm_20261215_r02/14_throughput_latency.svg) · [互联与仲裁](reports/gemm_20261215_r02/14_AXI互联与仲裁.md) |
+| 15 | [汇总表](results/gemm_20261215_r02/15_summary.csv)、[覆盖表](results/gemm_20261215_r02/15_coverage.csv)、[清单](results/gemm_20261215_r02/15_manifest.json) | [综合对照](figures/gemm_20261215_r02/15_tradeoffs.svg) · [架构与参数](reports/gemm_20261215_r02/15_架构与参数选型.md) |
 
 ## 数据字典
 
@@ -228,6 +328,22 @@ python3 -m experiments.step06 --config configs/sram.yaml --run-id "${RUN_ID}"
 | `06_windows.csv` | 用 `step05_case_id,organization,group_id` 标识窗口组，不同容量可共享相同的端口核算。`interval_ids` 对应上一步原始区间，`occurrences` 表示重复次数。每行读写量、周期及端口判定均按一次出现计算。`worst_group_id` 从组织表指向最小余量窗口组。 |
 | `06_candidates.csv` | `eligible` 要求前序、容量、平均及窗口检查通过。`handover` 标出保留理由。`primary` 优先复核，`review` 带有 `upstream_risks` 的上游假设风险。没有实际地址和冲突测量。 |
 | `06_access.csv` | 单个连续读写请求的字内偏移、长度、读写字次数以及未满写字数。关闭字节写使能时为每个不完整写字增加一次读。未并入整层流量。 |
+
+### 第 07 步数据字典
+
+在同一 `run_id` 内选 `07_layout.csv` 的 `case_id` 关联槽表与 Bank 表，按 `trace_id` 关联存活区间和请求。多条布局共用逻辑轨迹，流量按单条轨迹计算。所有带 `_B` 后缀的地址、步长与用量以字节计。物理行号以 SRAM 字计，从 0 开始。
+
+| 表与字段 | 含义 |
+|---|---|
+| `07_layout.csv` | `step06_case_id`、`step05_case_id` 关联原始组织及分块。`parent_case_id` 指本步单因素对照。`striped` 全局按字交织，`pingpong` 组内连续，`grouped` 组内交织，`separate_c` 让 C 独占高半组。 |
+| 布局判定 | `reserved_B` 含填充，`footprint_B` 再加基址空隙。任一 Bank 越界记 `overflow`。容量满足但均摊需求超限记 `pressure`，其余记 `static_fit`。另按 `aligned` 检查 16 B 行首对齐。保留第 06 步的 `priority,upstream_risks`。 |
+| `07_bank_usage.csv` | `live_peak_B,peak_epoch` 为整层同时存活峰值及首次达到的逻辑段。`high_water_B` 含空隙，用于越界检查。`peak_ops_per_cycle` 为最忙窗口的单端口等效字访问率。`peak_actions,potential_pairs,contending_ticks` 为静态重合信息，不等于实际停顿。 |
+| `07_slots.csv` | `slot` 标识实际副本。`base_B` 相对 SPM 起点，`local_base_B` 相对所选组。以 `Slot.from_record(row)` 读取，`address(offset)` 返回 Bank、物理行和字内偏移。`split(offset,length)` 逐字切分。越界方案只作诊断。 |
+| `07_lifetimes.csv` | 沿用 03 字段及半开区间。完整层的每次 `allocation_id` 关联一个固定槽，`previous_allocation_id` 标识该槽前次使用。 |
+| `07_events.csv` | `three_blocks` 覆盖 222 的三块交接，`periodic_block` 为 111 或 221 单块稳态示例，范围见布局表。`next_period` 标记 221 下跨块预取。起止 tick 乘所选布局的 `cycles_per_tick` 得周期边界。 |
+| `07_reference.csv,07_stride.csv` | 分别给出两个 64×64 输出块的存活与地址、指定 4 Bank 组织下 A0/B0 同列各行的 Bank 和字行。 |
+
+将窗口中的紧凑偏移转换为槽内实际偏移时，先用 `divmod(offset_B, row_stride_B)` 恢复起始行与行内字节位置。第 i 行以 `(起始行+i) × stride_B + 行内位置` 为槽内偏移，访问事件的 `row_B` 字节。实际步长 `stride_B` 来自槽表。不能直接用紧凑偏移跨越带填充的行。
 
 ## 复核已保存的结果
 

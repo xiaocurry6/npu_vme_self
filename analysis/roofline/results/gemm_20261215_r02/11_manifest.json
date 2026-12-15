@@ -1,0 +1,69 @@
+{
+  "run_id": "gemm_20261215_r02",
+  "step": "11",
+  "started": "2026-12-15T21:25:11+08:00",
+  "command": "python3 -m experiments.step11 --config configs/asymmetric.yaml --run-id gemm_20261215_r02",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step11.py",
+    "exit_code": 0,
+    "summary": "6 passed in 1.98s"
+  },
+  "finished": "2026-12-15T21:25:15+08:00",
+  "input_sha256": {
+    "configs/asymmetric.yaml": "510f8053cef4eabb4f70948dda878f21920bd38537852212ed0f2a52e5b4e824",
+    "../../plan/GEMM_Roofline分析计划.md": "15e2e44171bf1c1a59c0d86774294250a976e123cc6188d450220e985e92add3",
+    "results/gemm_20261214_r01/04_manifest.json": "6e985fa4f4acf2aecf8743fecc0992d6a5a438d4b7e919bb7d89e2dd5e4678b9",
+    "results/gemm_20261214_r01/04_config.yaml": "42d15365db3533004c24e4a272e6d446970e1ddb9723832912b699ff3fdf9f17",
+    "results/gemm_20261214_r01/04_traffic.csv": "5795b75f201ba1cb1f352aa0230172e58b9d0f1d3fe6ae167e8c75f6bf8706b0",
+    "results/gemm_20261214_r01/05_manifest.json": "eabcb5d30b1810efd4039e07196b1d6952c9b341455178ceb95d4df737099a85",
+    "results/gemm_20261214_r01/05_config.yaml": "ac312e1ca2187af450ca3daba04fb26e9e1d5b32080d35e0dc449f8b1ca882de",
+    "results/gemm_20261214_r01/05_profiles.csv": "472f24493f3445b9c4c3a3139f2eb6725deaae6e4a541f35f8e8039a2af9615e",
+    "results/gemm_20261214_r01/08_manifest.json": "8dc4f30573aaa6fcfcab3af54ad4c7a73054cfaf3b76b6f5faf47732a79232b4",
+    "results/gemm_20261214_r01/08_config.yaml": "9b18874f97fc605aa5ae3c0638e143ab906c6ab423a96cc207e11ba99b4031e4",
+    "results/gemm_20261214_r01/08_timing.csv": "f3859982540f55ccfb37569a98af16df36b0e24c923263d1b93755fdcc9aa419",
+    "results/gemm_20261214_r01/09_manifest.json": "1cf9a0abf0bdb9753714d8bd86299c87f6082fb279df3b5c627c66497c0be3eb",
+    "results/gemm_20261214_r01/09_config.yaml": "d135c1c94d11309817d3328be1d9178f2457f35b0702a64429e963f1165a683a",
+    "results/gemm_20261214_r01/09_sensitivity.csv": "f035c119af8d04189102283ec6ce411dd2760a94b83539f25eb45d4a33922abe",
+    "results/gemm_20261214_r01/10_manifest.json": "04dde73b61efa5eb59cfc860318da45d04f80cdef1c6d87098019fac8c0a6491",
+    "results/gemm_20261214_r01/10_config.yaml": "7e79a6681f449b4a7787b1f1f0a8859af710cbfcca330096b140fee3449bc70a",
+    "results/gemm_20261214_r01/10_summary.csv": "27696b6221bb47d01e74949cddb557ca47b9791ccd2c2a3e24cf177a94fe7fe8",
+    "experiments/step11.py": "5868d74afa0696660bbda0857ead60af3c731349fe7729b226de51ebbd8c36c5",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "experiments/plots.py": "4ff94155d1b596894ef2f1672a9c7f91da1b546122c786f40cb34c1e57f262fb",
+    "tests/test_step11.py": "0d775b076744681cf428f7a32af9e5bddf4c17c4fd642a7d37eff89ea7cb27bb",
+    "models/array.py": "42f8e0a75ac9e071f58de871a562509624a3baeb9031e88c11e80992667b1dde",
+    "models/dma.py": "5056b2b20ca768db40b678a462e5912f927f7d4e146503f71a74385d342867c9",
+    "models/tiling.py": "244aaf6ba14a1767b8852f5526b4ea0d9dc21f4b18a2938c18813eab15dc808d",
+    "models/working_set.py": "30d5e0a9980a61bebe276e9e53bb7af240bff55b04a0362796192d7c7e4db376",
+    "models/traffic.py": "8c292dfa5482e59fce9d178979f17489e17b31ce2a8ab82b9e7bf2b42895a734",
+    "models/feed.py": "102a18ca9a346366ecc7db456c821fe238dbac174a390a6795e8c150d652bbcf",
+    "models/roofline.py": "a30b8b9eb41613a6a270b1d0eb2d3891e5896503ebd6dd3c831c9a5db34b552f"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261215_r02/11_bandwidth.csv": "e149faf6836211226c08ae9d759e1645e84ed36c5e1af35b34fdfc2ff9690834",
+    "results/gemm_20261215_r02/11_config.yaml": "b0473d247e7fcb85232ac3e185b4665addc9dfffa461a0fa8c6a71e12f163ba2",
+    "results/gemm_20261215_r02/11_tests.txt": "89bc62686c3a101a49d734e0577fca9caf46155e028e5ff4089376872039c9cd",
+    "figures/gemm_20261215_r02/11_bottlenecks.svg": "29f0f461065754b85863d40e4531be80f9e3377a227d1880f70115aada145ac3",
+    "reports/gemm_20261215_r02/11_非对称访存带宽.md": "b0556f512d4077c797a14d1a4c2e2b5ae264a01755fb4f335c2dcc5cc2f7642b"
+  },
+  "manifest": "results/gemm_20261215_r02/11_manifest.json",
+  "checks": {
+    "passed": true,
+    "planned": 576,
+    "actual": 576,
+    "uncovered": 0,
+    "failed80": 236,
+    "passed80": 340,
+    "passed100": 276,
+    "p1_review": "missing"
+  }
+}

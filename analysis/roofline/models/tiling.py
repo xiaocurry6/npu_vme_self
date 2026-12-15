@@ -68,3 +68,18 @@ class Tiling:
         n = _axis(self.N, self.N_b, self.TE)
         k = _axis(self.K, self.K_b, self.KMAX)
         return Counter({(i, j, t): m[i] * n[j] * k[t] for i, j, t in product(m, n, k)})
+
+
+def resident_registers(tile, strategy, register_count=32):
+    """Allocate disjoint LMUL=1 operand rows with the Zvt 8/KMAX stride."""
+    rows, cols = ((x + tile.TE - 1) // tile.TE for x in (tile.M_b, tile.N_b))
+    if strategy != "A":
+        rows, cols = min(2, rows), min(2, cols)
+    if rows * cols > 4:
+        raise ValueError("residency")
+    stride = 8 // tile.KMAX
+    bases = [x for x in range(8, register_count) if x % 8 < stride][: rows + cols]
+    regs = {b + i * stride for b in bases for i in range(tile.KMAX)}
+    if tile.lmul != 1 or len(regs) != (rows + cols) * tile.KMAX or max(regs) >= register_count:
+        raise ValueError("registers")
+    return [rows, cols], bases

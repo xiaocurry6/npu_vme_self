@@ -1,0 +1,22 @@
+# §6.2。固定每个 06 候选的总容量与字长。
+policies: [striped, pingpong, grouped, separate_c]
+variants:
+  - {suffix: base, shift_B_words: 0, pad_words: 0}
+  - {suffix: offset, shift_B_words: 1, pad_words: 0}
+  - {suffix: padded, shift_B_words: 0, pad_words: 1}
+assumptions:
+  tensor_order: ACB
+  request_B: 16
+  merge_requests: false
+  include_last_row_pad: true
+  interval: half_open
+  port_estimate: uniform_window
+  c_partition: high_half
+reference:
+  step01_case_id: reuse
+  bank_KiB: 32
+  banks: 2
+  word_B: 16
+  focus: s063056_c128_1RW_n4_w128
+extra_64:
+  - {suffix: offset2, shift_B_words: 2, pad_words: 0}

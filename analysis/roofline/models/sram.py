@@ -90,3 +90,11 @@ class SRAM:
         partial = touched - full if write else 0
         reads = (0 if self.byte_write_enable else partial) if write else touched
         return reads, touched if write else 0, partial
+
+
+def shared_organization(capacity_KiB, banks, word_bits):
+    """Step 13 uses a single shared read/write port per independent bank."""
+    org = SRAM(capacity_KiB, banks, word_bits, "1RW")
+    if (banks, word_bits) not in {(2, 128), (4, 64), (4, 128), (8, 64), (8, 128), (4, 256)}:
+        raise ValueError("not a step 13 organization")
+    return org

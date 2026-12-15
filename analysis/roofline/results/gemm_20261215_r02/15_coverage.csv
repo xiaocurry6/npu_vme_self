@@ -1,0 +1,1170 @@
+run_id,step,case_id,status,reason,gap_pp,scene,tier,source
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p1_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d8p2_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e50_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e50_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e65_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e65_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e80_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e80_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e90_w128,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e90_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v85_e90_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e50_w256,解析可行,dma|vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e50_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e65_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e65_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e80_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e80_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e90_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e90_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p1_v100_e90_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e50_w256,未达标,dma|vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e50_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e65_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e65_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e80_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e80_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e90_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k1024_d16p2_v100_e90_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p1_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d8p2_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e50_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e50_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e65_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e65_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e80_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e80_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e90_w128,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e90_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v85_e90_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e50_w256,解析可行,dma|vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e50_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e65_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e65_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e80_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e80_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e90_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e90_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p1_v100_e90_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e50_w256,未达标,dma|vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k1024_d16p2_v100_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p1_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d8p2_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e50_w256,解析可行,dma|vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e50_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e65_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e65_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e80_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e80_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e90_w256,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p1_v100_e90_w512,解析可行,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e50_w256,未达标,dma|vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e50_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e65_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e65_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e80_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e80_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e90_w256,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,two_k256_d16p2_v100_e90_w512,未达标,vlsu|spm,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e50_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p1_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v70_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v85_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e50_w128,解析可行,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e50_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e50_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e65_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e65_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e65_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e80_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e80_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e80_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e90_w128,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e90_w256,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d8p2_v100_e90_w512,解析可行,shape|array,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e50_w256,解析可行,dma|vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e50_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e65_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e65_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e80_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e80_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e90_w256,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p1_v100_e90_w512,解析可行,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e80_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v70_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e50_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e90_w128,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v85_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e50_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e50_w256,未达标,dma|vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e50_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e65_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e65_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e65_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e80_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e80_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e80_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e90_w128,未达标,dma,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e90_w256,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,11,four_k256_d16p2_v100_e90_w512,未达标,vlsu,,,,11_bandwidth.csv
+gemm_20261215_r02,12,j00630,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j00798,未达标,dma,,,,12_shortlist.csv
+gemm_20261215_r02,12,j00882,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j03264,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j04128,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j07368,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j07836,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j07902,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j11016,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j12150,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j12384,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j13668,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j13980,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14125,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14130,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14131,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14132,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14574,未达标,residency,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14592,未达标,dma|vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14610,未达标,dma|vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j14628,未达标,dma|vlsu|capacity,,,,12_shortlist.csv
+gemm_20261215_r02,12,j16932,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j17514,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,12,j17598,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j23976,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j27552,未达标,dma,,,,12_shortlist.csv
+gemm_20261215_r02,12,j28236,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j28470,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j29556,解析可行,,,,,12_shortlist.csv
+gemm_20261215_r02,12,j30102,未达标,vlsu,,,,12_shortlist.csv
+gemm_20261215_r02,13,p0000,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0001,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0002,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0003,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0004,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0005,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0006,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0007,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0008,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0009,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0010,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0011,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0012,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0013,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0014,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0015,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0016,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0017,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0018,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0019,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0020,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0021,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0022,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0023,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0024,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0025,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0026,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0027,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0028,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0029,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0030,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0031,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0032,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0033,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0034,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0035,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0036,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0037,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0038,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0039,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0040,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0041,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0042,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0043,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0044,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0045,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0046,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0047,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0048,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0049,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0050,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0051,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0052,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0053,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0054,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0055,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0056,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0057,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0058,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0059,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0060,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0061,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0062,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0063,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0064,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0065,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0066,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0067,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0068,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0069,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0070,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0071,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0072,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0073,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0074,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0075,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0076,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0077,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0078,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0079,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0080,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0081,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0082,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0083,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0084,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0085,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0086,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0087,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0088,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0089,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0090,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0091,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0092,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0093,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0094,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0095,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0096,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0097,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0098,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0099,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0100,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0101,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0102,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0103,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0104,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0105,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0106,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0107,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0108,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0109,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0110,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0111,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0112,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0113,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0114,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0115,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0116,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0117,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0118,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0119,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0120,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0121,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0122,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0123,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0124,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0125,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0126,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0127,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0128,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0129,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0130,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0131,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0132,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0133,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0134,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0135,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0136,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0137,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0138,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0139,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0140,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0141,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0142,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0143,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0144,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0145,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0146,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0147,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0148,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0149,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0150,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0151,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0152,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0153,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0154,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0155,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0156,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0157,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0158,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0159,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0160,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0161,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0162,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0163,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0164,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0165,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0166,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0167,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0168,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0169,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0170,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0171,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0172,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0173,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0174,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0175,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0176,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0177,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0178,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0179,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0180,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0181,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0182,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0183,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0184,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0185,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0186,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0187,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0188,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0189,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0190,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0191,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0192,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0193,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0194,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0195,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0196,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0197,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0198,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0199,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0200,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0201,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0202,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0203,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0204,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0205,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0206,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0207,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0208,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0209,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0210,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0211,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0212,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0213,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0214,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0215,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0216,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0217,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0218,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0219,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0220,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0221,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0222,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0223,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0224,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0225,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0226,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0227,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0228,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0229,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0230,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0231,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0232,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0233,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0234,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0235,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0236,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0237,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0238,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0239,时序达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0240,未达标,SPM only,,,,13_timing.csv
+gemm_20261215_r02,13,p0241,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,13,p0242,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,13,p0243,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,13,p0244,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,13,p0245,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,13,p0246,未覆盖,仅解析评估,,,,13_timing.csv
+gemm_20261215_r02,14,x006,时序达标,spm_W,,,,14_topologies.csv
+gemm_20261215_r02,14,x007,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x008,时序达标,spm_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x012,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x013,未达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x014,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x015,未达标,spm_W,,,,14_topologies.csv
+gemm_20261215_r02,14,x016,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x017,时序达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x018,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x019,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x020,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x021,未达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x022,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x023,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x024,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x025,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x026,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x027,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x028,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x029,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x030,时序达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x031,时序达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x032,时序达标,memory,,,,14_topologies.csv
+gemm_20261215_r02,14,x033,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x034,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x035,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x036,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x037,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x038,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x039,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x040,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x041,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x042,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x043,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x044,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x045,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x046,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x047,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x048,未达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x049,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x050,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x051,未达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x052,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x053,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x054,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x055,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x056,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x057,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x058,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x059,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x060,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x061,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x062,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x063,未达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x064,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x065,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x066,未达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x067,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x068,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x069,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x070,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x071,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x072,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x073,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x074,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x075,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x076,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x077,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x078,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x079,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x080,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x081,时序达标,spm_W,,,,14_topologies.csv
+gemm_20261215_r02,14,x082,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x083,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x084,时序达标,spm_W,,,,14_topologies.csv
+gemm_20261215_r02,14,x085,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x086,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x097,未达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x098,时序达标,ddr_target_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x099,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x100,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x101,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x102,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x103,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x104,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x115,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x116,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x117,时序达标,spm_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x118,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x119,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x120,时序达标,spm_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x121,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x122,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x133,未达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,14,x134,时序达标,system_R,,,,14_topologies.csv
+gemm_20261215_r02,15,B_square_0_FP16,时序达标,,0.0,square,B,15_summary.csv
+gemm_20261215_r02,15,B_square_1_FP16,时序达标,,0.0,square,B,15_summary.csv
+gemm_20261215_r02,15,B_square_2_FP16,时序达标,,0.0,square,B,15_summary.csv
+gemm_20261215_r02,15,B_short_0_FP16,未达标,schedule,2.3548794958801467,short,B,15_summary.csv
+gemm_20261215_r02,15,B_short_1_FP16,未达标,schedule,3.15746082578674,short,B,15_summary.csv
+gemm_20261215_r02,15,B_short_2_FP16,时序达标,,0.0,short,B,15_summary.csv
+gemm_20261215_r02,15,B_rectangle_0_FP16,时序达标,,0.0,rectangle,B,15_summary.csv
+gemm_20261215_r02,15,B_rectangle_1_FP16,时序达标,,0.0,rectangle,B,15_summary.csv
+gemm_20261215_r02,15,B_rectangle_2_FP16,时序达标,,0.0,rectangle,B,15_summary.csv
+gemm_20261215_r02,15,B_edge_0_FP16,未达标,schedule,16.160675310606365,edge,B,15_summary.csv
+gemm_20261215_r02,15,B_edge_1_FP16,未达标,schedule,11.24860539844057,edge,B,15_summary.csv
+gemm_20261215_r02,15,B_edge_2_FP16,时序达标,,0.0,edge,B,15_summary.csv
+gemm_20261215_r02,15,B_decode_0_FP16,未达标,shape,78.41509988817478,decode,B,15_summary.csv
+gemm_20261215_r02,15,B_decode_1_FP16,未达标,shape,78.43450808926667,decode,B,15_summary.csv
+gemm_20261215_r02,15,B_decode_2_FP16,未达标,shape,78.43450808926667,decode,B,15_summary.csv
+gemm_20261215_r02,15,M1_square_0_FP16,未达标,schedule,31.15638826156712,square,M1,15_summary.csv
+gemm_20261215_r02,15,M1_square_1_FP16,未达标,schedule,31.48513660443705,square,M1,15_summary.csv
+gemm_20261215_r02,15,M1_square_2_FP16,时序达标,,0.0,square,M1,15_summary.csv
+gemm_20261215_r02,15,M1_short_0_FP16,未达标,schedule,35.86736336604285,short,M1,15_summary.csv
+gemm_20261215_r02,15,M1_short_1_FP16,未达标,schedule,36.10117976069865,short,M1,15_summary.csv
+gemm_20261215_r02,15,M1_short_2_FP16,未达标,schedule,10.187876540365925,short,M1,15_summary.csv
+gemm_20261215_r02,15,M1_rectangle_0_FP16,未达标,schedule,31.286437287401736,rectangle,M1,15_summary.csv
+gemm_20261215_r02,15,M1_rectangle_1_FP16,未达标,schedule,31.566391498104373,rectangle,M1,15_summary.csv
+gemm_20261215_r02,15,M1_rectangle_2_FP16,时序达标,,0.0,rectangle,M1,15_summary.csv
+gemm_20261215_r02,15,M1_edge_0_FP16,未达标,schedule,41.38790650119294,edge,M1,15_summary.csv
+gemm_20261215_r02,15,M1_edge_1_FP16,未达标,schedule,39.273981069068526,edge,M1,15_summary.csv
+gemm_20261215_r02,15,M1_edge_2_FP16,未达标,schedule,13.486554227008584,edge,M1,15_summary.csv
+gemm_20261215_r02,15,M1_decode_0_FP16,未达标,shape,79.1394650649288,decode,M1,15_summary.csv
+gemm_20261215_r02,15,M1_decode_1_FP16,未达标,shape,79.1443117412713,decode,M1,15_summary.csv
+gemm_20261215_r02,15,M1_decode_2_FP16,未达标,shape,79.1443117412713,decode,M1,15_summary.csv
+gemm_20261215_r02,15,M2_square_0_FP16,未达标,schedule,31.157884146141235,square,M2,15_summary.csv
+gemm_20261215_r02,15,M2_square_1_FP16,未达标,schedule,31.53232942962286,square,M2,15_summary.csv
+gemm_20261215_r02,15,M2_square_2_FP16,时序达标,,0.0,square,M2,15_summary.csv
+gemm_20261215_r02,15,M2_short_0_FP16,未达标,schedule,36.293544376239254,short,M2,15_summary.csv
+gemm_20261215_r02,15,M2_short_1_FP16,未达标,schedule,36.38502349048422,short,M2,15_summary.csv
+gemm_20261215_r02,15,M2_short_2_FP16,未达标,schedule,10.288684316722396,short,M2,15_summary.csv
+gemm_20261215_r02,15,M2_rectangle_0_FP16,未达标,schedule,31.28820242570422,rectangle,M2,15_summary.csv
+gemm_20261215_r02,15,M2_rectangle_1_FP16,未达标,schedule,31.612254202529922,rectangle,M2,15_summary.csv
+gemm_20261215_r02,15,M2_rectangle_2_FP16,时序达标,,0.0,rectangle,M2,15_summary.csv
+gemm_20261215_r02,15,M2_edge_0_FP16,未达标,schedule,41.44365128315194,edge,M2,15_summary.csv
+gemm_20261215_r02,15,M2_edge_1_FP16,未达标,schedule,39.289309947211265,edge,M2,15_summary.csv
+gemm_20261215_r02,15,M2_edge_2_FP16,未达标,schedule,13.491325831915635,edge,M2,15_summary.csv
+gemm_20261215_r02,15,M2_decode_0_FP16,未达标,shape,79.1394939905336,decode,M2,15_summary.csv
+gemm_20261215_r02,15,M2_decode_1_FP16,未达标,shape,79.14434034197141,decode,M2,15_summary.csv
+gemm_20261215_r02,15,M2_decode_2_FP16,未达标,shape,79.14434034197141,decode,M2,15_summary.csv
+gemm_20261215_r02,15,M3_square_0_FP16,未达标,schedule,31.15638826156712,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_1_FP16,未达标,schedule,31.48513660443705,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_2_FP16,时序达标,,0.0,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_3_FP16,时序达标,,0.0,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_4_FP16,时序达标,,0.0,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_short_0_FP16,未达标,schedule,35.86736336604285,short,M3,15_summary.csv
+gemm_20261215_r02,15,M3_short_1_FP16,未达标,schedule,36.10117976069865,short,M3,15_summary.csv
+gemm_20261215_r02,15,M3_short_2_FP16,未达标,schedule,10.187876540365925,short,M3,15_summary.csv
+gemm_20261215_r02,15,M3_short_3_FP16,未达标,schedule,2.2637872621192323,short,M3,15_summary.csv
+gemm_20261215_r02,15,M3_short_4_FP16,未达标,schedule,0.9872970948641369,short,M3,15_summary.csv
+gemm_20261215_r02,15,M3_rectangle_0_FP16,未达标,schedule,31.286437287401736,rectangle,M3,15_summary.csv
+gemm_20261215_r02,15,M3_rectangle_1_FP16,未达标,schedule,31.566391498104373,rectangle,M3,15_summary.csv
+gemm_20261215_r02,15,M3_rectangle_2_FP16,时序达标,,0.0,rectangle,M3,15_summary.csv
+gemm_20261215_r02,15,M3_rectangle_3_FP16,时序达标,,0.0,rectangle,M3,15_summary.csv
+gemm_20261215_r02,15,M3_rectangle_4_FP16,时序达标,,0.0,rectangle,M3,15_summary.csv
+gemm_20261215_r02,15,M3_edge_0_FP16,未达标,schedule,41.38790650119294,edge,M3,15_summary.csv
+gemm_20261215_r02,15,M3_edge_1_FP16,未达标,schedule,39.273981069068526,edge,M3,15_summary.csv
+gemm_20261215_r02,15,M3_edge_2_FP16,未达标,schedule,13.486554227008584,edge,M3,15_summary.csv
+gemm_20261215_r02,15,M3_edge_3_FP16,未达标,schedule,2.400449711526964,edge,M3,15_summary.csv
+gemm_20261215_r02,15,M3_edge_4_FP16,未达标,schedule,7.679024777397647,edge,M3,15_summary.csv
+gemm_20261215_r02,15,M3_decode_0_FP16,未达标,shape,79.1394650649288,decode,M3,15_summary.csv
+gemm_20261215_r02,15,M3_decode_1_FP16,未达标,shape,79.1443117412713,decode,M3,15_summary.csv
+gemm_20261215_r02,15,M3_decode_2_FP16,未达标,shape,79.1443117412713,decode,M3,15_summary.csv
+gemm_20261215_r02,15,M3_decode_3_FP16,未达标,shape,78.49879236348578,decode,M3,15_summary.csv
+gemm_20261215_r02,15,M3_decode_4_FP16,未达标,shape,78.45978558831604,decode,M3,15_summary.csv
+gemm_20261215_r02,15,M4_square_0_FP16,未达标,schedule,31.157884146141235,square,M4,15_summary.csv
+gemm_20261215_r02,15,M4_square_1_FP16,未达标,schedule,31.53232942962286,square,M4,15_summary.csv
+gemm_20261215_r02,15,M4_square_2_FP16,时序达标,,0.0,square,M4,15_summary.csv
+gemm_20261215_r02,15,M4_square_3_FP16,时序达标,,0.0,square,M4,15_summary.csv
+gemm_20261215_r02,15,M4_square_4_FP16,时序达标,,0.0,square,M4,15_summary.csv
+gemm_20261215_r02,15,M4_short_0_FP16,未达标,schedule,36.293544376239254,short,M4,15_summary.csv
+gemm_20261215_r02,15,M4_short_1_FP16,未达标,schedule,36.38502349048422,short,M4,15_summary.csv
+gemm_20261215_r02,15,M4_short_2_FP16,未达标,schedule,10.288684316722396,short,M4,15_summary.csv
+gemm_20261215_r02,15,M4_short_3_FP16,未达标,schedule,2.296967837648378,short,M4,15_summary.csv
+gemm_20261215_r02,15,M4_short_4_FP16,未达标,schedule,0.9987267288987356,short,M4,15_summary.csv
+gemm_20261215_r02,15,M4_rectangle_0_FP16,未达标,schedule,31.28820242570422,rectangle,M4,15_summary.csv
+gemm_20261215_r02,15,M4_rectangle_1_FP16,未达标,schedule,31.612254202529922,rectangle,M4,15_summary.csv
+gemm_20261215_r02,15,M4_rectangle_2_FP16,时序达标,,0.0,rectangle,M4,15_summary.csv
+gemm_20261215_r02,15,M4_rectangle_3_FP16,时序达标,,0.0,rectangle,M4,15_summary.csv
+gemm_20261215_r02,15,M4_rectangle_4_FP16,时序达标,,0.0,rectangle,M4,15_summary.csv
+gemm_20261215_r02,15,M4_edge_0_FP16,未达标,schedule,41.44365128315194,edge,M4,15_summary.csv
+gemm_20261215_r02,15,M4_edge_1_FP16,未达标,schedule,39.289309947211265,edge,M4,15_summary.csv
+gemm_20261215_r02,15,M4_edge_2_FP16,未达标,schedule,13.491325831915635,edge,M4,15_summary.csv
+gemm_20261215_r02,15,M4_edge_3_FP16,未达标,schedule,2.419930537291848,edge,M4,15_summary.csv
+gemm_20261215_r02,15,M4_edge_4_FP16,未达标,schedule,7.67660685131114,edge,M4,15_summary.csv
+gemm_20261215_r02,15,M4_decode_0_FP16,未达标,shape,79.1394939905336,decode,M4,15_summary.csv
+gemm_20261215_r02,15,M4_decode_1_FP16,未达标,shape,79.14434034197141,decode,M4,15_summary.csv
+gemm_20261215_r02,15,M4_decode_2_FP16,未达标,shape,79.14434034197141,decode,M4,15_summary.csv
+gemm_20261215_r02,15,M4_decode_3_FP16,未达标,shape,78.49883637829616,decode,M4,15_summary.csv
+gemm_20261215_r02,15,M4_decode_4_FP16,未达标,shape,78.45983192013387,decode,M4,15_summary.csv
+gemm_20261215_r02,15,H1_square_0_FP16,未达标,VLSU,54.6399085700134,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_square_1_FP16,未达标,VLSU,54.83584790626511,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_square_2_FP16,未达标,VLSU,35.47023484829021,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_square_3_FP16,未达标,schedule,8.530246009213037,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_square_4_FP16,未达标,schedule,5.643191189870911,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_short_0_FP16,未达标,VLSU,57.47890236453313,short,H1,15_summary.csv
+gemm_20261215_r02,15,H1_short_1_FP16,未达标,VLSU,57.52844048179304,short,H1,15_summary.csv
+gemm_20261215_r02,15,H1_short_2_FP16,未达标,VLSU,43.959078904132944,short,H1,15_summary.csv
+gemm_20261215_r02,15,H1_short_3_FP16,未达标,VLSU,26.48314890029184,short,H1,15_summary.csv
+gemm_20261215_r02,15,H1_short_4_FP16,未达标,VLSU,26.20198676516009,short,H1,15_summary.csv
+gemm_20261215_r02,15,H1_rectangle_0_FP16,未达标,VLSU,54.69869866391788,rectangle,H1,15_summary.csv
+gemm_20261215_r02,15,H1_rectangle_1_FP16,未达标,VLSU,54.869599812104866,rectangle,H1,15_summary.csv
+gemm_20261215_r02,15,H1_rectangle_2_FP16,未达标,VLSU,35.65052183519516,rectangle,H1,15_summary.csv
+gemm_20261215_r02,15,H1_rectangle_3_FP16,未达标,schedule,9.101407726946952,rectangle,H1,15_summary.csv
+gemm_20261215_r02,15,H1_rectangle_4_FP16,未达标,schedule,6.8583673264398515,rectangle,H1,15_summary.csv
+gemm_20261215_r02,15,H1_edge_0_FP16,未达标,VLSU,59.936031786794175,edge,H1,15_summary.csv
+gemm_20261215_r02,15,H1_edge_1_FP16,未达标,VLSU,58.87057156514336,edge,H1,15_summary.csv
+gemm_20261215_r02,15,H1_edge_2_FP16,未达标,VLSU,44.885884389744405,edge,H1,15_summary.csv
+gemm_20261215_r02,15,H1_edge_3_FP16,未达标,VLSU,22.25878718569827,edge,H1,15_summary.csv
+gemm_20261215_r02,15,H1_edge_4_FP16,未达标,VLSU,27.600723531489713,edge,H1,15_summary.csv
+gemm_20261215_r02,15,H1_decode_0_FP16,未达标,shape,79.5616654145879,decode,H1,15_summary.csv
+gemm_20261215_r02,15,H1_decode_1_FP16,未达标,shape,79.5637308679583,decode,H1,15_summary.csv
+gemm_20261215_r02,15,H1_decode_2_FP16,未达标,shape,79.5637308679583,decode,H1,15_summary.csv
+gemm_20261215_r02,15,H1_decode_3_FP16,未达标,shape,79.2201689887709,decode,H1,15_summary.csv
+gemm_20261215_r02,15,H1_decode_4_FP16,未达标,shape,79.20335152502948,decode,H1,15_summary.csv
+gemm_20261215_r02,15,H2_square_0_FP16,未达标,VLSU,54.6399085700134,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_square_1_FP16,未达标,VLSU,54.83584790626511,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_square_2_FP16,未达标,VLSU,35.47023484829021,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_square_3_FP16,未达标,schedule,8.530246009213037,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_square_4_FP16,未达标,schedule,5.643191189870911,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_square_5_FP16,未达标,schedule,5.544934653285372,square,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_0_FP16,未达标,VLSU,57.47890236453313,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_1_FP16,未达标,VLSU,57.52844048179304,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_2_FP16,未达标,VLSU,43.959078904132944,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_3_FP16,未达标,VLSU,26.48314890029184,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_4_FP16,未达标,VLSU,26.20198676516009,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_short_5_FP16,未达标,VLSU,26.155355061337882,short,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_0_FP16,未达标,VLSU,54.69869866391788,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_1_FP16,未达标,VLSU,54.869599812104866,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_2_FP16,未达标,VLSU,35.65052183519516,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_3_FP16,未达标,schedule,9.101407726946952,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_4_FP16,未达标,schedule,6.8583673264398515,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_rectangle_5_FP16,未达标,schedule,7.554911952953147,rectangle,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_0_FP16,未达标,VLSU,59.936031786794175,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_1_FP16,未达标,VLSU,58.87057156514336,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_2_FP16,未达标,VLSU,44.885884389744405,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_3_FP16,未达标,VLSU,22.25878718569827,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_4_FP16,未达标,VLSU,27.600723531489713,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_edge_5_FP16,未达标,VLSU,34.18984081612125,edge,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_0_FP16,未达标,shape,79.5616654145879,decode,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_1_FP16,未达标,shape,79.5637308679583,decode,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_2_FP16,未达标,shape,79.5637308679583,decode,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_3_FP16,未达标,shape,79.2201689887709,decode,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_4_FP16,未达标,shape,79.20335152502948,decode,H2,15_summary.csv
+gemm_20261215_r02,15,H2_decode_5_FP16,未达标,shape,79.20683792461088,decode,H2,15_summary.csv
+gemm_20261215_r02,15,R_square_0_FP16,时序达标,,0.0,square,R,15_summary.csv
+gemm_20261215_r02,15,F_short_3_FP16,未达标,VLSU,28.25358004001236,short,F,15_summary.csv
+gemm_20261215_r02,15,C2_square_0_FP16,未达标,VLSU,55.38388149624165,square,C2,15_summary.csv
+gemm_20261215_r02,15,B_square_0_BF16,时序达标,,0.0,square,B,15_summary.csv
+gemm_20261215_r02,15,B_square_0_INT8,时序达标,,0.0,square,B,15_summary.csv
+gemm_20261215_r02,15,M3_square_0_BF16,未达标,schedule,31.15638826156712,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_0_INT8,未达标,schedule,25.484475184431478,square,M3,15_summary.csv
+gemm_20261215_r02,15,M3_square_0_FP32,未达标,VLSU,38.92464001192412,square,M3,15_summary.csv
+gemm_20261215_r02,15,H1_square_0_BF16,未达标,VLSU,54.6399085700134,square,H1,15_summary.csv
+gemm_20261215_r02,15,H1_square_0_INT8,未达标,schedule,52.26724189345072,square,H1,15_summary.csv
+gemm_20261215_r02,15,B_square_3_FP16,未达标,capacity +32 KiB,,square,B,selection.yaml
+gemm_20261215_r02,15,B_square_4_FP16,未达标,capacity +128 KiB,,square,B,selection.yaml
+gemm_20261215_r02,15,B_square_5_FP16,未达标,capacity +256 KiB,,square,B,selection.yaml
+gemm_20261215_r02,15,B_short_3_FP16,未达标,capacity +32 KiB,,short,B,selection.yaml
+gemm_20261215_r02,15,B_short_4_FP16,未达标,capacity +128 KiB,,short,B,selection.yaml
+gemm_20261215_r02,15,B_short_5_FP16,未达标,capacity +256 KiB,,short,B,selection.yaml
+gemm_20261215_r02,15,B_rectangle_3_FP16,未达标,capacity +32 KiB,,rectangle,B,selection.yaml
+gemm_20261215_r02,15,B_rectangle_4_FP16,未达标,capacity +128 KiB,,rectangle,B,selection.yaml
+gemm_20261215_r02,15,B_rectangle_5_FP16,未达标,capacity +256 KiB,,rectangle,B,selection.yaml
+gemm_20261215_r02,15,B_edge_3_FP16,未达标,capacity +32 KiB,,edge,B,selection.yaml
+gemm_20261215_r02,15,B_edge_4_FP16,未达标,capacity +128 KiB,,edge,B,selection.yaml
+gemm_20261215_r02,15,B_edge_5_FP16,未达标,capacity +256 KiB,,edge,B,selection.yaml
+gemm_20261215_r02,15,B_decode_3_FP16,未达标,capacity +32 KiB,,decode,B,selection.yaml
+gemm_20261215_r02,15,B_decode_4_FP16,未达标,capacity +128 KiB,,decode,B,selection.yaml
+gemm_20261215_r02,15,B_decode_5_FP16,未达标,capacity +256 KiB,,decode,B,selection.yaml
+gemm_20261215_r02,15,M1_square_3_FP16,未达标,capacity +32 KiB,,square,M1,selection.yaml
+gemm_20261215_r02,15,M1_square_4_FP16,未达标,capacity +128 KiB,,square,M1,selection.yaml
+gemm_20261215_r02,15,M1_square_5_FP16,未达标,capacity +256 KiB,,square,M1,selection.yaml
+gemm_20261215_r02,15,M1_short_3_FP16,未达标,capacity +32 KiB,,short,M1,selection.yaml
+gemm_20261215_r02,15,M1_short_4_FP16,未达标,capacity +128 KiB,,short,M1,selection.yaml
+gemm_20261215_r02,15,M1_short_5_FP16,未达标,capacity +256 KiB,,short,M1,selection.yaml
+gemm_20261215_r02,15,M1_rectangle_3_FP16,未达标,capacity +32 KiB,,rectangle,M1,selection.yaml
+gemm_20261215_r02,15,M1_rectangle_4_FP16,未达标,capacity +128 KiB,,rectangle,M1,selection.yaml
+gemm_20261215_r02,15,M1_rectangle_5_FP16,未达标,capacity +256 KiB,,rectangle,M1,selection.yaml
+gemm_20261215_r02,15,M1_edge_3_FP16,未达标,capacity +32 KiB,,edge,M1,selection.yaml
+gemm_20261215_r02,15,M1_edge_4_FP16,未达标,capacity +128 KiB,,edge,M1,selection.yaml
+gemm_20261215_r02,15,M1_edge_5_FP16,未达标,capacity +256 KiB,,edge,M1,selection.yaml
+gemm_20261215_r02,15,M1_decode_3_FP16,未达标,capacity +32 KiB,,decode,M1,selection.yaml
+gemm_20261215_r02,15,M1_decode_4_FP16,未达标,capacity +128 KiB,,decode,M1,selection.yaml
+gemm_20261215_r02,15,M1_decode_5_FP16,未达标,capacity +256 KiB,,decode,M1,selection.yaml
+gemm_20261215_r02,15,M2_square_3_FP16,未达标,capacity +32 KiB,,square,M2,selection.yaml
+gemm_20261215_r02,15,M2_square_4_FP16,未达标,capacity +128 KiB,,square,M2,selection.yaml
+gemm_20261215_r02,15,M2_square_5_FP16,未达标,capacity +256 KiB,,square,M2,selection.yaml
+gemm_20261215_r02,15,M2_short_3_FP16,未达标,capacity +32 KiB,,short,M2,selection.yaml
+gemm_20261215_r02,15,M2_short_4_FP16,未达标,capacity +128 KiB,,short,M2,selection.yaml
+gemm_20261215_r02,15,M2_short_5_FP16,未达标,capacity +256 KiB,,short,M2,selection.yaml
+gemm_20261215_r02,15,M2_rectangle_3_FP16,未达标,capacity +32 KiB,,rectangle,M2,selection.yaml
+gemm_20261215_r02,15,M2_rectangle_4_FP16,未达标,capacity +128 KiB,,rectangle,M2,selection.yaml
+gemm_20261215_r02,15,M2_rectangle_5_FP16,未达标,capacity +256 KiB,,rectangle,M2,selection.yaml
+gemm_20261215_r02,15,M2_edge_3_FP16,未达标,capacity +32 KiB,,edge,M2,selection.yaml
+gemm_20261215_r02,15,M2_edge_4_FP16,未达标,capacity +128 KiB,,edge,M2,selection.yaml
+gemm_20261215_r02,15,M2_edge_5_FP16,未达标,capacity +256 KiB,,edge,M2,selection.yaml
+gemm_20261215_r02,15,M2_decode_3_FP16,未达标,capacity +32 KiB,,decode,M2,selection.yaml
+gemm_20261215_r02,15,M2_decode_4_FP16,未达标,capacity +128 KiB,,decode,M2,selection.yaml
+gemm_20261215_r02,15,M2_decode_5_FP16,未达标,capacity +256 KiB,,decode,M2,selection.yaml
+gemm_20261215_r02,15,M3_square_5_FP16,未达标,capacity +128 KiB,,square,M3,selection.yaml
+gemm_20261215_r02,15,M3_short_5_FP16,未达标,capacity +128 KiB,,short,M3,selection.yaml
+gemm_20261215_r02,15,M3_rectangle_5_FP16,未达标,capacity +128 KiB,,rectangle,M3,selection.yaml
+gemm_20261215_r02,15,M3_edge_5_FP16,未达标,capacity +128 KiB,,edge,M3,selection.yaml
+gemm_20261215_r02,15,M3_decode_5_FP16,未达标,capacity +128 KiB,,decode,M3,selection.yaml
+gemm_20261215_r02,15,M4_square_5_FP16,未达标,capacity +128 KiB,,square,M4,selection.yaml
+gemm_20261215_r02,15,M4_short_5_FP16,未达标,capacity +128 KiB,,short,M4,selection.yaml
+gemm_20261215_r02,15,M4_rectangle_5_FP16,未达标,capacity +128 KiB,,rectangle,M4,selection.yaml
+gemm_20261215_r02,15,M4_edge_5_FP16,未达标,capacity +128 KiB,,edge,M4,selection.yaml
+gemm_20261215_r02,15,M4_decode_5_FP16,未达标,capacity +128 KiB,,decode,M4,selection.yaml
+gemm_20261215_r02,15,H1_square_5_FP16,未达标,capacity +128 KiB,,square,H1,selection.yaml
+gemm_20261215_r02,15,H1_short_5_FP16,未达标,capacity +128 KiB,,short,H1,selection.yaml
+gemm_20261215_r02,15,H1_rectangle_5_FP16,未达标,capacity +128 KiB,,rectangle,H1,selection.yaml
+gemm_20261215_r02,15,H1_edge_5_FP16,未达标,capacity +128 KiB,,edge,H1,selection.yaml
+gemm_20261215_r02,15,H1_decode_5_FP16,未达标,capacity +128 KiB,,decode,H1,selection.yaml

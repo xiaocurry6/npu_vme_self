@@ -1,0 +1,185 @@
+precision: FP16->FP32
+run_id: gemm_20261215_r02
+base_run_id: gemm_20261214_r01
+shared:
+  ddr: 256
+  burst: 16
+  outstanding: 4
+  latency: 50
+  arb: RR
+  pressure: 25
+target_pct: 80
+units:
+  work: MAC
+  time: cycle
+  traffic: B
+  throughput: MAC/cycle
+  bandwidth: B/cycle
+  capacity: KiB
+  bytes_per_KiB: 1024
+layers:
+  square:
+  - 1024
+  - 1024
+  - 1024
+  short:
+  - 1024
+  - 1024
+  - 256
+  rectangle:
+  - 128
+  - 1024
+  - 1024
+  edge:
+  - 127
+  - 255
+  - 513
+  decode:
+  - 1
+  - 1024
+  - 1024
+tiers:
+  B:
+  - 8
+  - 2
+  - 128
+  - 128
+  - 2
+  - T1
+  M1:
+  - 16
+  - 1
+  - 256
+  - 128
+  - 4
+  - T2
+  M2:
+  - 16
+  - 1
+  - 256
+  - 128
+  - 4
+  - T3
+  M3:
+  - 16
+  - 1
+  - 256
+  - 256
+  - 4
+  - T2
+  M4:
+  - 16
+  - 1
+  - 256
+  - 256
+  - 4
+  - T3
+  H1:
+  - 16
+  - 2
+  - 512
+  - 256
+  - 8
+  - T3
+  H2:
+  - 16
+  - 2
+  - 512
+  - 512
+  - 8
+  - T3
+  R:
+  - 8
+  - 2
+  - 256
+  - 128
+  - 4
+  - T2
+  F:
+  - 16
+  - 2
+  - 256
+  - 256
+  - 4
+  - T3
+  C2:
+  - 16
+  - 2
+  - 256
+  - 128
+  - 4
+  - T2
+blocks:
+- - 64
+  - 64
+  - 128
+  - 32
+- - 64
+  - 64
+  - 64
+  - 32
+- - 128
+  - 64
+  - 64
+  - 64
+- - 128
+  - 128
+  - 32
+  - 64
+- - 128
+  - 128
+  - 128
+  - 64
+- - 128
+  - 128
+  - 256
+  - 64
+upstream:
+  '11':
+    passed: true
+    planned: 576
+    actual: 576
+    uncovered: 0
+    failed80: 236
+    passed80: 340
+    passed100: 276
+    p1_review: missing
+  '12':
+    passed: true
+    planned: 2654208
+    actual: 2654208
+    passed80: 527243
+    failed80: 2126965
+    passed100: 407328
+    uncovered: 0
+    scan_rows: 18432
+    shortlist_rows: 31812
+    precision_checks: 25380
+    windows: 82215
+  '13':
+    passed: true
+    planned: 247
+    simulated: 241
+    overflow: 0
+    analytical_only: 6
+    unaccounted: 0
+    met80: 196
+    all_deadlines: 25
+    layouts: 98
+    trace_words: 659
+  '14':
+    passed: true
+    planned: 135
+    actual: 135
+    uncovered: 0
+    gemm: 96
+    failed80: 20
+    replay_rows: 36
+    bypass:
+      p0055:
+      - 8719863
+      - 1
+      p0208:
+      - 822263
+      - 506
+    trace_events: 600

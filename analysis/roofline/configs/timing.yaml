@@ -1,0 +1,27 @@
+# 第 07 步的实际 case_id，不改变槽地址。
+cases:
+  single: s058440_c64_1RW_n2_w256_striped_base
+  ab_double: s058444_c64_1RW_n2_w256_striped_base
+  double: s058448_c64_1RW_n2_w256_striped_base
+  one_rw: s063056_c128_1RW_n1_w256_striped_base
+  one_split: s063056_c128_1R1W_n1_w256_striped_base
+  two: s063056_c128_1RW_n2_w128_striped_offset
+  four: s063056_c128_1RW_n4_w64_striped_offset2
+  concentrated: s063056_c128_1RW_n4_w64_pingpong_base
+  grouped: s063056_c128_1RW_n4_w64_grouped_base
+  padded: s063056_c128_1RW_n4_w128_striped_padded
+  tail: s058448_c64_1RW_n2_w256_striped_base
+tail: [127, 125, 67]
+modes: [serial, concurrent]
+assumptions:
+  queue_words_per_flow: 8
+  input_slice_buffers: 2
+  beat_B: 16
+  read_latency: 1
+  write_visibility: 1
+  dma_B_per_cycle: 8
+  ara_B_per_cycle: 16
+  partial_write: byte_enable
+  overlap: prefetch_next_segment_and_drain_previous_block
+  stage_boundary: drain_queues_reset_round_robin
+trace: {case: concentrated, mode: concurrent, cycles_per_stage: 12}

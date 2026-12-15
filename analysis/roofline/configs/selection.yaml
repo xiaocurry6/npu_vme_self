@@ -1,0 +1,26 @@
+precision: FP16->FP32
+run_id: gemm_20261215_r02
+base_run_id: gemm_20261214_r01
+shared: {ddr: 256, burst: 16, outstanding: 4, latency: 50, arb: RR, pressure: 25}
+target_pct: 80
+units: {work: MAC, time: cycle, traffic: B, throughput: MAC/cycle, bandwidth: B/cycle, capacity: KiB, bytes_per_KiB: 1024}
+layers:
+  square: [1024,1024,1024]
+  short: [1024,1024,256]
+  rectangle: [128,1024,1024]
+  edge: [127,255,513]
+  decode: [1,1024,1024]
+# D, P_K, DMA bit, SPM KiB, banks, topology
+tiers:
+  B: [8,2,128,128,2,T1]
+  M1: [16,1,256,128,4,T2]
+  M2: [16,1,256,128,4,T3]
+  M3: [16,1,256,256,4,T2]
+  M4: [16,1,256,256,4,T3]
+  H1: [16,2,512,256,8,T3]
+  H2: [16,2,512,512,8,T3]
+  R: [8,2,256,128,4,T2]
+  F: [16,2,256,256,4,T3]
+  C2: [16,2,256,128,4,T2]
+# M_b, N_b, K_b, TE. First is the common control.
+blocks: [[64,64,128,32],[64,64,64,32],[128,64,64,64],[128,128,32,64],[128,128,128,64],[128,128,256,64]]

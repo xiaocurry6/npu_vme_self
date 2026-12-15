@@ -1,0 +1,156 @@
+layers:
+  square:
+  - 1024
+  - 1024
+  - 1024
+  rectangle:
+  - 128
+  - 1024
+  - 1024
+  decode:
+  - 1
+  - 1024
+  - 1024
+  edge:
+  - 127
+  - 255
+  - 513
+  hand32:
+  - 32
+  - 32
+  - 32
+  hand64:
+  - 32
+  - 32
+  - 64
+  spm:
+  - 1024
+  - 1024
+  - 256
+precisions:
+  FP16:
+  - 1
+  - 2
+  BF16:
+  - 1
+  - 2
+  INT8:
+  - 1
+  - 2
+  - 4
+  FP32:
+  - 1
+D:
+- 4
+- 8
+- 16
+- 32
+block:
+- 64
+- 64
+- 64
+TE: 32
+capacity_KiB: 128
+word_bits: 128
+banks: 4
+port: 1RW
+copies: '222'
+strategy: A
+targets:
+- 80
+- 100
+default:
+  dma: 8
+  depth: 8
+  latency: 1
+  policy: striped
+  variant: base
+  mode: concurrent
+sensitivity:
+  dma:
+  - 12
+  - 16
+  - 32
+  depth:
+  - 1
+  - 2
+  - 4
+  - 16
+  latency:
+  - 2
+  - 4
+  policy:
+  - pingpong
+  - grouped
+  - separate_c
+  variant:
+  - offset
+  - padded
+  mode:
+  - serial
+sensitivity_layers:
+- square
+- rectangle
+- decode
+- edge
+pairs:
+- - 4
+  - 4
+  - 8
+  - 1
+- - 8
+  - 4
+  - 16
+  - 1
+- - 16
+  - 4
+  - 32
+  - 1
+run_id: gemm_20261214_r01
+rtl:
+  revision: b40562d5fbe5dca5fa22e5c8c39cc73790543d15
+  NrLanes: 4
+  VLEN_bit: 4096
+  ELEN_bit: 64
+  port_bit: 128
+  vrf_registers: 32
+  banks_per_lane: 8
+  ports_per_bank: 1
+  read_valid_delay: 1
+  load_result_queue_depth: 2
+  max_beats: 256
+  page_B: 4096
+variants:
+- suffix: base
+  shift_B_words: 0
+  pad_words: 0
+- suffix: offset
+  shift_B_words: 1
+  pad_words: 0
+- suffix: padded
+  shift_B_words: 0
+  pad_words: 1
+inherited:
+  queue_words_per_flow: 8
+  input_slice_buffers: 2
+  beat_B: 16
+  read_latency: 1
+  write_visibility: 1
+  dma_B_per_cycle: 8
+  ara_B_per_cycle: 16
+  partial_write: byte_enable
+  overlap: prefetch_next_segment_and_drain_previous_block
+  stage_boundary: drain_queues_reset_round_robin
+formats:
+  FP16->FP32:
+    SEW: 16
+    KMAX: 2
+  BF16->FP32:
+    SEW: 16
+    KMAX: 2
+  INT8->INT32:
+    SEW: 8
+    KMAX: 4
+  FP32->FP32:
+    SEW: 32
+    KMAX: 1

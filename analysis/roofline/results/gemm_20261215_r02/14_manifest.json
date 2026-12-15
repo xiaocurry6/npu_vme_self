@@ -1,0 +1,79 @@
+{
+  "run_id": "gemm_20261215_r02",
+  "step": "14",
+  "started": "2026-12-15T21:58:58+08:00",
+  "command": "python3 -m experiments.step14 --run-id gemm_20261215_r02 --workers 7",
+  "cwd": "/home/robe/npu_vme_self/analysis/roofline",
+  "python": "3.11.3",
+  "executable": "/home/robe/anaconda3/bin/python3",
+  "dependencies": {
+    "PyYAML": "6.0",
+    "matplotlib": "3.7.1",
+    "numpy": "1.24.3",
+    "pytest": "7.3.1"
+  },
+  "tests": {
+    "command": "/home/robe/anaconda3/bin/python3 -m pytest -q tests/test_step14.py",
+    "exit_code": 0,
+    "summary": "10 passed in 0.55s"
+  },
+  "finished": "2026-12-15T22:00:25+08:00",
+  "input_sha256": {
+    "configs/interconnect.yaml": "98b4710ff4972671bcae06ace797b92fc8ddde56560699c180703ae798d9913f",
+    "results/gemm_20261215_r02/13_manifest.json": "f8ac1c4845e90add1b07d7df23d943270731eacd0fd592e3c44603286956fb15",
+    "../../plan/GEMM_Roofline分析计划.md": "15e2e44171bf1c1a59c0d86774294250a976e123cc6188d450220e985e92add3",
+    "../../plan/NPU_DMA设计要点.md": "afa4c35f8bcf1e181f2c22be6433da410306a515a2ad9dca6f2b72b60032e419",
+    "results/gemm_20261215_r02/13_config.yaml": "a09c3c5547294704cdee790e655cf135e785a9c78fdf7090361e4d189f3f9bb5",
+    "results/gemm_20261215_r02/13_timing.csv": "c8be17ec4113ea68d8b7b67f098a5bf641b475a3248e3afeae3e066211af0679",
+    "results/gemm_20261215_r02/13_layout.csv": "45533c910a1af7890dff2da40f456a0709f87e0d8671d658b2dfee48423cb8b2",
+    "results/gemm_20261215_r02/13_trace.csv": "2d6608126c24aa218eb09b2d12123bf53fa3a7ce99a208225f5e4de97f3ea766",
+    "/home/robe/npu_vme/ara/hardware/src/ara_system.sv": "d3884c32ffc3a885f6b40ba2d247edc53d1e23c9d6a16d1c16b75af728e5e27d",
+    "/home/robe/npu_vme/ara/hardware/src/ara_soc.sv": "9a8f93948dbd0dc1b3da85eb907b60134480815fef0ebd25c885ceb07862b945",
+    "experiments/common.py": "e1292b2c763c1d439db0b78e56ea0e12564e30f43efb84964526e480f3223120",
+    "experiments/plots.py": "4ff94155d1b596894ef2f1672a9c7f91da1b546122c786f40cb34c1e57f262fb",
+    "experiments/step14.py": "9c53e845d263e4d01035effc31360a52adb2e108ce59d3a9e05dd5bdf003def9",
+    "experiments/step14_report.py": "a2fbb8fbfe2c240701356df3644fdd41efaa04f7f27bf04ef4c4a75e0f9d5914",
+    "tests/test_step14.py": "0f683465d9c9717d99d1537e702b38f06753dec4add9510eab98dad10b8a0833",
+    "models/interconnect.py": "e49b8c83038901f7f76351efded24bb5269da54b2d31db1841861e334d577368",
+    "models/sram.py": "927c801e2086b071875599415cfef956669510f9e501cbc3bf8c1febf0547c1f",
+    "models/layout.py": "5d4432cf6f3162c6b2c5eae524d4b7c182c0b1a991bd638753f4e44a8f0e0d62",
+    "models/array.py": "42f8e0a75ac9e071f58de871a562509624a3baeb9031e88c11e80992667b1dde",
+    "models/tiling.py": "3fbc146da66d4463913a13e245494a19fe94e95ad15539f1a87d0ab5379420cf",
+    "simulator/arbitration.py": "f99f564f0907a9d431ba86993fb6c9e0b83b3fb2f2c9e082111c042cb0f61950",
+    "simulator/axi.py": "11eaa1792926efb1b28606fb2b3f1f8d696d6f9e6a6d8562ea576a3c33059b0b",
+    "simulator/engine.py": "b780cd6f6f61790ad1e2715bfe1c16172ccd8b2bbdcec25f8ac7fdafed8d5673",
+    "simulator/metrics.py": "3e5ee1910ec3768d05621d409c3df33d584c26fa04f3fcba31f7ff80af22116c",
+    "simulator/requests.py": "5666792aeba0c987f603b8096ec60a5ffce8dbe271156bf1402a3431843bb0b2",
+    "simulator/banks.py": "851c6a996c37ba84aa568f2237030d5d5678a10c1a075a1376d6c3813ada05c4"
+  },
+  "artifact_sha256": {
+    "results/gemm_20261215_r02/14_arbitration.csv": "585fb19c09bd0d39d7d91f0f0b1487c880f3863c3be2ee6dc8a087ebad5afae8",
+    "results/gemm_20261215_r02/14_config.yaml": "158ca62da90f6968b27acb2c034e11cb080744794af086f280909be427826d1c",
+    "results/gemm_20261215_r02/14_tests.txt": "b220c9eee751387028ae617abc12f3cc285ab465873a3ef02e4fb2e5e65c0dd2",
+    "results/gemm_20261215_r02/14_topologies.csv": "6517ec9c142e41feb7df130d1150fcbd821f3c2b13f9f0c7f4a59369e3a2ea32",
+    "results/gemm_20261215_r02/14_trace.csv": "271c75787832e51d29f5afbcd7b18b382740fb08bced0dcc04324f5128bcc3ec",
+    "figures/gemm_20261215_r02/14_throughput_latency.svg": "4f91a7f144efb1d782e29332a3c304216a56ede74be2d383b1550b2c03644469",
+    "reports/gemm_20261215_r02/14_AXI互联与仲裁.md": "726e55f898753d8e2dba014f01b7ba3e3b419ec8a17b3e756cbf3bf3f31fdc1a"
+  },
+  "manifest": "results/gemm_20261215_r02/14_manifest.json",
+  "checks": {
+    "passed": true,
+    "planned": 135,
+    "actual": 135,
+    "uncovered": 0,
+    "gemm": 96,
+    "failed80": 20,
+    "replay_rows": 36,
+    "bypass": {
+      "p0055": [
+        8719863,
+        1
+      ],
+      "p0208": [
+        822263,
+        506
+      ]
+    },
+    "trace_events": 600
+  }
+}

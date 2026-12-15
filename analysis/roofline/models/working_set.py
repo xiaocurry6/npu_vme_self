@@ -84,3 +84,13 @@ def working_set(
         spm_peak_B=peak,
         peak_epoch=peak_epoch,
     )
+
+
+def block_allocations(plan, copies):
+    """Three output blocks cover a double-buffer wrap. Return physical slot reuse."""
+    from dataclasses import replace
+    from models.dma import generate
+
+    t = plan.tile
+    moves, _ = generate(replace(plan, tile=replace(t, N=3 * t.N)))
+    return working_set(moves, tuple(copies))

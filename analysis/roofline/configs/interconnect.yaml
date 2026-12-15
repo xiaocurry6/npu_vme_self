@@ -1,0 +1,29 @@
+run_id: gemm_20261215_r02
+base_run_id: gemm_20261214_r01
+ara_src: /home/robe/npu_vme/ara/hardware/src
+reference: p0055
+failure: p0208
+topologies: [T1,T2,T3]
+defaults: {dma: 256, ddr: 256, burst: 16, outstanding: 4, latency: 50, policy: RR, pressure: 25}
+scan:
+  dma: [128,256,512]
+  ddr: [128,256,512]
+  burst: [4,8,16,32,64]
+  outstanding: [1,2,4,8,16]
+  latency: [20,50,100,200]
+  policy: [RR, fixed, WRR]
+  pressure: [0,10,25,50]
+controller_B: 32
+turnaround: 2
+write_response: 8
+fifo_B: 8192
+cpu_outstanding: 16
+reference_B: 16
+cpu_request_B: 64
+read_ratio: 0.75
+seed: 1426
+priority: [dma, vlsu, cpu]
+weights: {dma: 2, vlsu: 2, cpu: 1}
+spm_queue_words: 8
+input_slices: 2
+trace_limit: 100

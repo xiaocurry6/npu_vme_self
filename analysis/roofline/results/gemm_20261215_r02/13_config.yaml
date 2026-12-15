@@ -1,0 +1,84 @@
+base_run_id: gemm_20261214_r01
+control: j07902
+four: j07836
+organizations:
+- - 2
+  - 128
+- - 4
+  - 64
+- - 4
+  - 128
+- - 8
+  - 64
+- - 8
+  - 128
+- - 4
+  - 256
+policies:
+- striped
+- grouped
+- pingpong
+variants:
+- base
+- offset
+- padded
+dma_beat_B:
+- 16
+- 32
+- 64
+selected:
+- j00630
+- j00882
+- j07368
+- j12150
+- j12384
+- j13668
+- j14130
+- j00798
+- j03264
+- j13980
+- j16932
+- j17598
+- j23976
+- j28236
+- j28470
+- j29556
+- j17514
+- j27552
+- j30102
+- j14125
+- j14131
+- j14132
+- j04128
+- j11016
+- j14574
+- j14592
+- j14610
+- j14628
+fractional:
+- j13980
+- j14130
+- j14125
+- j30102
+trace_cycles: 10
+run_id: gemm_20261215_r02
+assumptions:
+  queue_words_per_flow: 8
+  input_slice_buffers: 2
+  beat_B: 16
+  read_latency: 1
+  write_visibility: 1
+  dma_B_per_cycle: 8
+  ara_B_per_cycle: 16
+  partial_write: byte_enable
+  overlap: prefetch_next_segment_and_drain_previous_block
+  stage_boundary: drain_queues_reset_round_robin
+trace:
+  cycles_per_stage: 10
+reference:
+  two_concurrent_ideal:
+  - 9179168
+  - 4
+  two_concurrent_banks:
+  - 9179168
+  - 4

@@ -73,7 +73,7 @@ def demand(cfg, plan, q, d, pk, u):
         {s: n for s, (n, _) in groups.items()},
         d,
         pk,
-        2,
+        plan.input_B,
         float(budget),
         cfg["assumptions"]["vrf_mode"],
         rtl,
@@ -200,3 +200,111 @@ def handover(plan, a, copies, cfg):
         if e["phase"] == "compute" and e["tensor"] == "A" and e["block_id"] == 0
     )
     return spans, period, compute / period
+
+
+def asymmetric(profile, dma_link, vlsu_link, spm_rate):
+    """Serial payload budgets for DMA and VLSU. Profile ratios are per output block."""
+    peak = profile["peak_mac_per_cycle"]
+    rates = dict(
+        dma=dma_link["effective"],
+        vlsu=vlsu_link["effective"],
+        spm=spm_rate,
+        array=profile["array_peak_B_per_cycle"],
+    )
+    intensities = dict(
+        dma=profile["dma_mac_per_B"],
+        vlsu=1 / (1 / profile["ara_load_mac_per_B"] + 1 / profile["ara_store_mac_per_B"]),
+        spm=profile["spm_total_mac_per_B"],
+        array=profile["array_input_mac_per_B"],
+    )
+    roofs = dict(shape=profile["shape_roof"], vrf=profile["vrf_rw_roof"])
+    roofs.update({k: v * intensities[k] for k, v in rates.items()})
+    p = min(roofs.values())
+    result = dict(
+        P_roof=p,
+        u_roof=p / peak,
+        limit="|".join(k for k, v in roofs.items() if abs(v - p) < 1e-9),
+    )
+    result.update({k + "_roof": v for k, v in roofs.items()})
+    for name, channel in (("dma", dma_link), ("vlsu", vlsu_link)):
+        result.update({name + "_" + k: v for k, v in channel.items()})
+    result["spm_effective"] = spm_rate
+    return result
+
+
+def requirements(profile, channels, pct):
+    """B/cycle requirements, efficiency thresholds in percent and positive deficits."""
+    target = profile["peak_mac_per_cycle"] * pct / 100
+    result = {}
+    for key, field in (
+        ("dma", "dma"),
+        ("load", "ara_load"),
+        ("store", "ara_store"),
+        ("vrf", "vrf_rw"),
+        ("array", "array_input"),
+        ("spm", "spm_total"),
+    ):
+        result[key + "_req"] = round(target / profile[field + "_mac_per_B"], 12)
+    result["vlsu_req"] = round(result["load_req"] + result["store_req"], 12)
+    for key in ("dma", "vlsu"):
+        result[key + "_min_pct"] = 100 * result[key + "_req"] / channels[key + "_raw"]
+    for key in ("dma", "vlsu", "spm"):
+        result[key + "_gap"] = max(0, result[key + "_req"] - channels[key + "_effective"])
+    result.update(
+        pass_bound=channels["P_roof"] + 1e-9 >= target,
+        gap_MAC_per_cycle=max(0, target - channels["P_roof"]),
+    )
+    return {
+        k + str(pct): round(v, 12) if isinstance(v, float) else v for k, v in result.items()
+    }
+
+
+def typed_block(cfg, dims, strategy, keep, size):
+    """One regular output block. Reject nonregular grids instead of padding tails."""
+    from models.tiling import resident_registers
+
+    m, n, k, te = dims
+    M, N, K = cfg["layer"]
+    if M % m or N % n or K % k:
+        raise ValueError("nonregular grid")
+    t = Tiling(m, n, K, m, n, k, te, 4 // size, cfg["rtl"]["VLEN_bit"])
+    group, bases = resident_registers(t, strategy, cfg["rtl"]["vrf_registers"])
+    groups = ceil(m / (group[0] * te)) * ceil(n / (group[1] * te))
+    a = dict(
+        cfg["windows"],
+        group_tiles=group,
+        source_bases=bases,
+        ticks_per_segment=max(cfg["windows"]["ticks_per_segment"], 4 * groups),
+    )
+    plan = dma.Plan(t, strategy, "MN", keep, size)
+    events, epochs = traffic.logical_requests(plan, a)
+    return plan, a, traffic.totals(events), epochs
+
+
+def scheduled_requests(plan, a, copies):
+    """Logical ticks for one single-C period or three ping-pong blocks."""
+    from models.working_set import block_allocations
+
+    double = copies[2] == 2
+    events, epochs = traffic.logical_requests(plan, a, 3 if double else 1)
+    buffers, _ = block_allocations(plan, copies)
+    period = epochs * a["ticks_per_segment"]
+    if not double:
+        events, period = single_c(events, epochs, a["ticks_per_segment"], copies)
+        # The periodic first prefetch belongs to the previous period.
+        for e in events:
+            if copies[0] == 2 and e["epoch"] == 1 and e["action"] == "dma_in":
+                e["start_tick"] -= period
+                e["end_tick"] -= period
+    alloc = {b["allocation_id"]: b for b in buffers}
+    spans = {}
+    for e in events:
+        aid = e["allocation_id"]
+        e["slot"] = alloc[aid]["slot"]
+        left, right = spans.get(aid, (e["start_tick"], e["end_tick"]))
+        spans[aid] = min(left, e["start_tick"]), max(right, e["end_tick"])
+    for e in events:
+        aid = e["allocation_id"]
+        e["live_from"], e["live_until"] = spans[aid]
+        e["slot_B"] = alloc[aid]["slot_B"]
+    return events, period

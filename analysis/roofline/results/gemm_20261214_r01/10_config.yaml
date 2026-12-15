@@ -1,0 +1,26 @@
+axis: base
+bounds_subset: '222'
+mode: concurrent
+primary: two
+rejected: s116740_c128_1RW_n2_w128_pingpong_base
+run_id: gemm_20261214_r01
+scenario: square
+targets:
+- 80
+- 100
+units:
+- MAC
+- cycle
+- B
+- KiB
+- B/cycle
+upstream_steps:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9

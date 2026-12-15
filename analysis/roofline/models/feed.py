@@ -125,3 +125,30 @@ def vector_counts(event, case, rtl):
         )
     )
     return dict(ara_vector_B=vector, ara_vectors=vectors, ara_ideal_beats=beats * vectors)
+
+
+def link(width_bit, request_B, *, efficiency_pct=None, effective_B_per_cycle=None):
+    """One independent payload channel. Requests may span several physical beats."""
+    if (
+        type(width_bit) is not int
+        or width_bit <= 0
+        or width_bit % 8
+        or type(request_B) is not int
+        or request_B <= 0
+    ):
+        raise ValueError("positive byte-aligned link and request required")
+    if (efficiency_pct is None) == (effective_B_per_cycle is None):
+        raise ValueError("choose efficiency or direct bandwidth")
+    raw = width_bit // 8
+    effective = (
+        raw * efficiency_pct / 100 if efficiency_pct is not None else effective_B_per_cycle
+    )
+    if not 0 < effective <= raw:
+        raise ValueError("invalid effective rate")
+    return dict(
+        width_bit=width_bit,
+        request_B=request_B,
+        raw=raw,
+        effective=effective,
+        efficiency_pct=efficiency_pct if efficiency_pct is not None else effective * 100 / raw,
+    )

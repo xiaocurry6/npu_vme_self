@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="153.7778mm" viewBox="0 0 1440 1384" font-family="Arial, Helvetica, sans-serif" xml:space="preserve" font-size="25" fill="#17232c">
+<title>Single-tile NPU architecture based on CVA6 and Ara</title>
+<desc>Four vector lanes with a distributed VRF, a per-lane SFU and a shared Zvt matrix unit. The proposed tile memory path reuses the VLSU. Arrows indicate logical connections. The queue symbols are schematic.</desc>
+<g id="Tile">
+<rect x="0" y="0" width="1440" height="1384" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="15" y="34" width="1410" height="1167" fill="none" stroke="#6e7c86" stroke-width="2.6" stroke-dasharray="12 8"/>
+<rect x="42" y="12" width="105" height="45" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="94" y="46.03" font-size="38" font-weight="700" fill="#17232c" text-anchor="middle">Tile</text>
+<rect x="88" y="78" width="1264" height="80" fill="#eeb38f" stroke="#344653" stroke-width="2.4"/>
+<text x="720" y="131.03" font-size="38" font-weight="700" fill="#17232c" text-anchor="middle">CVA6 Scalar Core</text>
+<rect x="88" y="222" width="1264" height="822" fill="#accb8c" stroke="#344653" stroke-width="3"/>
+<text x="114" y="292.66" font-size="34" font-weight="700" fill="#17232c" text-anchor="start">Ara-based NPU</text>
+<rect x="88" y="1099" width="928" height="70" fill="#f2d883" stroke="#344653" stroke-width="2.4"/>
+<text x="552" y="1146.01" font-size="35" font-weight="700" fill="#17232c" text-anchor="middle">Tile SPM</text>
+<rect x="1124" y="1099" width="228" height="70" fill="#efbdb7" stroke="#344653" stroke-width="2.4"/>
+<text x="1238" y="1146.01" font-size="35" font-weight="700" fill="#17232c" text-anchor="middle">DMA</text>
+<rect x="88" y="1248" width="1264" height="66" fill="#e8ecef" stroke="#344653" stroke-width="2.4"/>
+<text x="720" y="1292.32" font-size="33" font-weight="700" fill="#17232c" text-anchor="middle">External Memory</text>
+</g>
+<g id="Memory-and-DMA">
+<path d="M88,118 L73,126 L73,110 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M88,1134 L73,1142 L73,1126 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M74,118 L51,118 L51,1134 L74,1134" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="31" y="493" width="40" height="266" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="60" y="634.92" font-size="26" font-weight="700" fill="#245e7f" text-anchor="middle" transform="rotate(-90 60 634.92)">Scalar load / store</text>
+<path d="M1352,118 L1366,110.7 L1366,125.3 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M1352,1134 L1366,1126.7 L1366,1141.3 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M1365,118 L1389,118 L1389,1134 L1365,1134" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<rect x="1369" y="524" width="40" height="202" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="1380" y="633.92" font-size="26" font-weight="700" fill="#344653" text-anchor="middle" transform="rotate(90 1380 633.92)">MMIO / IRQ</text>
+<path d="M1016,1134 L1031,1126 L1031,1142 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1124,1134 L1109,1142 L1109,1126 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1030,1134 L1110,1134" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M1238,1169 L1246,1184 L1230,1184 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1238,1248 L1230,1233 L1246,1233 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1238,1183 L1238,1234" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+</g>
+<g id="Front-end">
+<rect x="428" y="246" width="342" height="95" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="599" y="284.29" font-size="30" font-weight="700" fill="#17232c" text-anchor="middle">Dispatcher</text>
+<text x="599" y="322.57" font-size="25" font-weight="400" fill="#17232c" text-anchor="middle">vtype, vl, mtype</text>
+<rect x="845" y="246" width="480" height="95" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="953" y="302.95" font-size="29" font-weight="700" fill="#17232c" text-anchor="middle">Sequencer</text>
+<rect x="1060" y="260" width="247" height="67" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="1183.5" y="288.29" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">Global Hazard</text>
+<text x="1183.5" y="315.17" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">Table</text>
+<path d="M599,158 L606.3,172 L591.7,172 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M599,246 L591.7,232 L606.3,232 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M599,171 L599,233" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<text x="621" y="198.57" font-size="25" font-weight="400" fill="#344653" text-anchor="start">Accelerator interface</text>
+<path d="M770,293 L784,285.7 L784,300.3 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M845,293 L831,300.3 L831,285.7 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M783,293 L832,293" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+</g>
+<g id="Issue-and-completion">
+<path d="M954,341 L954,377" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<path d="M232,416 L224.7,402 L239.3,402 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M515,889 L507.7,875 L522.3,875 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M232,403 L232,377 L1330,377 L1330,846 L515,846 L515,876" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<circle cx="954" cy="377" r="4.5" fill="#344653"/>
+<circle cx="561" cy="377" r="4.5" fill="#344653"/>
+<path d="M980,889 L972.7,875 L987.3,875 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M980,846 L980,876" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<circle cx="980" cy="846" r="4.5" fill="#344653"/>
+<path d="M1189,889 L1181.7,875 L1196.3,875 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M1189,846 L1189,876" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<circle cx="1189" cy="846" r="4.5" fill="#344653"/>
+</g>
+<g id="Vector-load-store">
+<rect x="114" y="416" width="244" height="600" fill="#b4d0e3" stroke="#344653" stroke-width="2.4"/>
+<text x="236" y="481.63" font-size="31" font-weight="700" fill="#17232c" text-anchor="middle">VLSU</text>
+<rect x="177" y="648" width="160" height="66" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="257" y="689.92" font-size="26" font-weight="700" fill="#17232c" text-anchor="middle">AddrGen</text>
+<rect x="177" y="538" width="160" height="84" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="257" y="574.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">VLDU</text>
+<text x="257" y="602.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Load</text>
+<rect x="177" y="742" width="160" height="84" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="257" y="778.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">VSTU</text>
+<text x="257" y="806.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Store</text>
+<path d="M257,622 L264.3,636 L249.7,636 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M257,648 L257,635" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<path d="M257,742 L249.7,728 L264.3,728 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M257,714 L257,729" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<rect x="177" y="874" width="160" height="125" fill="#f6f8f9" stroke="#344653" stroke-width="2.4"/>
+<text x="257" y="917.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Tile I/O</text>
+<text x="257" y="960.23" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">vtle / vtse</text>
+<path d="M177,580 L162,588 L162,572 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M139,1016 L139,580 L163,580" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M177,784 L139,784" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<circle cx="139" cy="784" r="4.5" fill="#245e7f"/>
+<path d="M139,1016 L147,1031 L131,1031 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M139,1099 L131,1084 L147,1084 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M139,1030 L139,1085" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M142,974 L157,966 L157,982 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M177,974 L162,982 L162,966 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M156,974 L163,974" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<circle cx="139" cy="974" r="4.5" fill="#245e7f"/>
+</g>
+<g id="Four-vector-lanes">
+<rect x="436" y="409" width="874" height="370" fill="#b4d0e3" stroke="#344653" stroke-width="2.5"/>
+<rect x="428" y="417" width="874" height="370" fill="#b4d0e3" stroke="#344653" stroke-width="2.5"/>
+<rect x="420" y="425" width="874" height="370" fill="#b4d0e3" stroke="#344653" stroke-width="2.5"/>
+<rect x="412" y="433" width="874" height="370" fill="#f6f8f9" stroke="#344653" stroke-width="2.5"/>
+<text x="434" y="476.6" font-size="28" font-weight="700" fill="#17232c" text-anchor="start">Lane 0</text>
+<text x="1260" y="475.57" font-size="25" font-weight="400" fill="#17232c" text-anchor="end">4 lanes  ·  64 bits per lane  ·  VLEN = 4096 bits</text>
+<path d="M561,489 L553.7,475 L568.3,475 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M561,377 L561,476" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<rect x="434" y="489" width="185" height="72" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="526.5" y="519.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Lane</text>
+<text x="526.5" y="547.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Sequencer</text>
+<rect x="434" y="639" width="185" height="87" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="526.5" y="677.08" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Operand</text>
+<text x="526.5" y="705.08" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Requester</text>
+<path d="M526,639 L518.7,625 L533.3,625 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M526,561 L526,626" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<path d="M662,683 L648,690.3 L648,675.7 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M619,683 L649,683" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+</g>
+<g id="Vector-register-file">
+<rect x="662" y="501" width="181" height="225" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="752.5" y="538.6" font-size="28" font-weight="700" fill="#17232c" text-anchor="middle">VRF</text>
+<rect x="676" y="553" width="153" height="159" fill="#b4d0e3" stroke="#344653" stroke-width="2"/>
+<path d="M752.5,553 L752.5,712" fill="none" stroke="#344653" stroke-width="2"/>
+<text x="714" y="581.23" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B0</text>
+<text x="791" y="581.23" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B1</text>
+<path d="M676,592.75 L829,592.75" fill="none" stroke="#344653" stroke-width="2"/>
+<text x="714" y="620.98" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B2</text>
+<text x="791" y="620.98" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B3</text>
+<path d="M676,632.5 L829,632.5" fill="none" stroke="#344653" stroke-width="2"/>
+<text x="714" y="660.73" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B4</text>
+<text x="791" y="660.73" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B5</text>
+<path d="M676,672.25 L829,672.25" fill="none" stroke="#344653" stroke-width="2"/>
+<text x="714" y="700.48" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B6</text>
+<text x="791" y="700.48" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">B7</text>
+</g>
+<g id="Operand-queues">
+<rect x="889" y="501" width="165" height="225" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="971.5" y="538.23" font-size="24" font-weight="700" fill="#17232c" text-anchor="middle">Operand</text>
+<text x="971.5" y="565.23" font-size="24" font-weight="700" fill="#17232c" text-anchor="middle">Queues</text>
+<rect x="904" y="580" width="135" height="31" fill="#fbefd2" stroke="#344653" stroke-width="2"/>
+<path d="M937.75,580 L937.75,611" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M971.5,580 L971.5,611" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M1005.25,580 L1005.25,611" fill="none" stroke="#344653" stroke-width="2"/>
+<rect x="904" y="628" width="135" height="31" fill="#fbefd2" stroke="#344653" stroke-width="2"/>
+<path d="M937.75,628 L937.75,659" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M971.5,628 L971.5,659" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M1005.25,628 L1005.25,659" fill="none" stroke="#344653" stroke-width="2"/>
+<rect x="904" y="676" width="135" height="31" fill="#fbefd2" stroke="#344653" stroke-width="2"/>
+<path d="M937.75,676 L937.75,707" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M971.5,676 L971.5,707" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M1005.25,676 L1005.25,707" fill="none" stroke="#344653" stroke-width="2"/>
+<path d="M889,614 L874,622 L874,606 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M843,614 L875,614" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+</g>
+<g id="Lane-execution">
+<rect x="1097" y="501" width="140" height="59" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="1167" y="539.08" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">VALU</text>
+<path d="M1097,530.5 L1082,538.5 L1082,522.5 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1054,530.5 L1083,530.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M1237,530.5 L1261,530.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="1097" y="584" width="140" height="59" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="1167" y="622.08" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">VMFPU</text>
+<path d="M1097,613.5 L1082,621.5 L1082,605.5 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1054,613.5 L1083,613.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M1237,613.5 L1261,613.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<circle cx="1261" cy="613.5" r="4.5" fill="#245e7f"/>
+<rect x="1097" y="667" width="140" height="59" fill="#efbdb7" stroke="#344653" stroke-width="2.4"/>
+<text x="1167" y="705.08" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">SFU</text>
+<path d="M1097,696.5 L1082,704.5 L1082,688.5 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1054,696.5 L1083,696.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M1237,696.5 L1261,696.5" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<circle cx="1261" cy="696.5" r="4.5" fill="#245e7f"/>
+<path d="M752,726 L760,741 L744,741 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1261,530.5 L1261,765 L752,765 L752,740" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<text x="1084" y="751.89" font-size="23" font-weight="400" fill="#245e7f" text-anchor="middle">Writeback</text>
+</g>
+<g id="Lane-memory">
+<rect x="518" y="572" width="16" height="17" fill="#f6f8f9" stroke="none" stroke-width="0"/>
+<path d="M662,580 L647,588 L647,572 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M337,580 L648,580" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="909" y="758" width="14" height="14" fill="#f6f8f9" stroke="none" stroke-width="0"/>
+<path d="M337,784 L352,776 L352,792 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M916,726 L916,784 L351,784" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+</g>
+<g id="Global-units">
+<rect x="412" y="889" width="491" height="127" fill="#b4d0e3" stroke="#344653" stroke-width="2.4"/>
+<text x="657.5" y="928.95" font-size="29" font-weight="700" fill="#17232c" text-anchor="middle">VME (Zvt)</text>
+<rect x="430" y="949" width="198" height="50" fill="#ffffff" stroke="#344653" stroke-width="2.4"/>
+<text x="529" y="982.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">Matrix Tiles</text>
+<rect x="689" y="949" width="196" height="50" fill="#efbdb7" stroke="#344653" stroke-width="2.4"/>
+<text x="787" y="982.58" font-size="25" font-weight="700" fill="#17232c" text-anchor="middle">MAC Array</text>
+<path d="M628,974 L643,966 L643,982 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M689,974 L674,982 L674,966 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M642,974 L675,974" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<path d="M337,974 L352,966 L352,982 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M430,974 L415,982 L415,966 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M351,974 L416,974" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="936" y="889" width="170" height="127" fill="#b4d0e3" stroke="#344653" stroke-width="2.4"/>
+<text x="1021" y="946.6" font-size="28" font-weight="700" fill="#17232c" text-anchor="middle">MASKU</text>
+<text x="1021" y="984.23" font-size="24" font-weight="400" fill="#17232c" text-anchor="middle">Mask logic</text>
+<rect x="1139" y="889" width="171" height="127" fill="#b4d0e3" stroke="#344653" stroke-width="2.4"/>
+<text x="1224.5" y="946.6" font-size="28" font-weight="700" fill="#17232c" text-anchor="middle">SLDU</text>
+<text x="1224.5" y="983.89" font-size="23" font-weight="400" fill="#17232c" text-anchor="middle">Slide / reduce</text>
+</g>
+<g id="Lane-global-data-paths">
+<rect x="784" y="837" width="16" height="18" fill="#accb8c" stroke="none" stroke-width="0"/>
+<path d="M792,803 L800,818 L784,818 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M792,889 L784,874 L800,874 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M792,817 L792,875" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="1056" y="837" width="16" height="18" fill="#accb8c" stroke="none" stroke-width="0"/>
+<path d="M1064,803 L1072,818 L1056,818 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1064,889 L1056,874 L1072,874 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1064,817 L1064,875" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<rect x="1259" y="837" width="16" height="18" fill="#accb8c" stroke="none" stroke-width="0"/>
+<path d="M1267,803 L1275,818 L1259,818 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1267,889 L1259,874 L1275,874 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M1267,817 L1267,875" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<text x="769" y="830.89" font-size="23" font-weight="400" fill="#245e7f" text-anchor="end">Cross-lane data</text>
+</g>
+<g id="Legend">
+<path d="M367,1352 L352,1360 L352,1344 Z" fill="#245e7f" stroke="none" stroke-width="0"/>
+<path d="M278,1352 L353,1352" fill="none" stroke="#245e7f" stroke-width="3.9"/>
+<text x="389" y="1360.92" font-size="26" font-weight="400" fill="#17232c" text-anchor="start">Data / memory</text>
+<path d="M865,1352 L851,1359.3 L851,1344.7 Z" fill="#344653" stroke="none" stroke-width="0"/>
+<path d="M776,1352 L852,1352" fill="none" stroke="#344653" stroke-width="2.9" stroke-dasharray="10 7"/>
+<text x="887" y="1360.92" font-size="26" font-weight="400" fill="#17232c" text-anchor="start">Instructions / control</text>
+</g>
+</svg>

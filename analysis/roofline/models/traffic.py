@@ -303,3 +303,39 @@ def maxima(timeline):
         "one_per_source_B",
     )
     return {key: max(x[key] for x in timeline) for key in keys}
+
+
+def logical_requests(plan, assumptions, count=1):
+    """Generate typed rectangle requests before any port or bank arbitration."""
+    from dataclasses import replace
+    from models import dma
+    from models.working_set import working_set
+
+    t = plan.tile
+    moves, segments = dma.generate(replace(plan, tile=replace(t, N=count * t.N)))
+    buffers, _ = working_set(moves)
+    case = dict(
+        TE=t.TE, K=t.K, strategy=plan.strategy, input_B=plan.input_B, output_B=plan.output_B
+    )
+    events = windows(segments, moves, buffers, case, "reuse", assumptions)
+    if totals(events)["dma_B"] != dma.totals(moves)["dma_B"]:
+        raise ArithmeticError("DMA volume mismatch")
+    return events, len(segments) // count
+
+
+def peak_window_rates(events):
+    """Sweep half-open requests and return independent peak payloads per logical tick."""
+    changes = defaultdict(Counter)
+    for e in events:
+        left, right = e["start_tick"], e["end_tick"]
+        per_tick = e["length_B"] / (right - left)
+        changes[left][e["source"]] += per_tick
+        changes[right][e["source"]] -= per_tick
+    live = Counter()
+    high = Counter()
+    for t in sorted(changes):
+        live.update(changes[t])
+        for key in ("DMA", "Ara"):
+            high[key] = max(high[key], live[key])
+        high["SPM"] = max(high["SPM"], sum(live.values()))
+    return high
