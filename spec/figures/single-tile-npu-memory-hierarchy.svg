@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 868" width="160mm" height="83.663mm" role="img" aria-labelledby="title desc">
+<title id="title">单 Tile NPU 存储层次结构图</title>
+<desc id="desc">寄存器层的 16 KiB VRF 和 64 KiB 矩阵寄存器文件可按行或列互传数据，并通过 VLSU 访问 256 KiB Tile SPM 和外部存储器。DMA 在 Tile SPM 与外部存储器之间双向搬移数据。CVA6 的可缓存取指和数据访问经一级缓存，访问 Tile SPM 时绕过一级数据缓存。矩阵 tile 按 32 位元素视图绘制。双向箭头表示逻辑数据传输路径。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, Source Han Sans SC, sans-serif" text-anchor="middle" fill="#15191C">
+<g id="registers">
+<rect x="464" y="12" width="1184" height="206" fill="#F8FAFC" stroke="#15191C" stroke-width="2.3"/>
+<text x="481" y="56" font-weight="700" font-size="34" text-anchor="start">寄存器层</text>
+<rect x="486" y="77" width="452" height="119" fill="#FBF3E4" stroke="#15191C" stroke-width="2.3"/>
+<path d="M486 137 L938 137" fill="none" stroke="#15191C" stroke-width="2.15"/>
+<path d="M599 137 L599 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M712 137 L712 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M825 137 L825 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<text x="712" y="118.26" font-size="32" font-weight="700">VRF　16 KiB</text>
+<text x="542.5" y="176.71" font-size="29">Lane 0</text>
+<text x="655.5" y="176.71" font-size="29">Lane 1</text>
+<text x="768.5" y="176.71" font-size="29">Lane 2</text>
+<text x="881.5" y="176.71" font-size="29">Lane 3</text>
+<rect x="1174" y="77" width="452" height="119" fill="#FBF3E4" stroke="#15191C" stroke-width="2.3"/>
+<path d="M1174 137 L1626 137" fill="none" stroke="#15191C" stroke-width="2.15"/>
+<path d="M1287 137 L1287 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M1400 137 L1400 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M1513 137 L1513 196" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<text x="1400" y="118.26" font-size="32" font-weight="700">矩阵寄存器文件　64 KiB</text>
+<text x="1230.5" y="176.71" font-size="29">mt0</text>
+<text x="1343.5" y="176.71" font-size="29">mt4</text>
+<text x="1456.5" y="176.71" font-size="29">mt8</text>
+<text x="1569.5" y="176.71" font-size="29">mt12</text>
+<path d="M939 137 L955.5 128.75 L955.5 145.25 Z" fill="#15191C"/>
+<path d="M1173 137 L1156.5 145.25 L1156.5 128.75 Z" fill="#15191C"/>
+<path d="M953.5 137 L1158.5 137" fill="none" stroke="#15191C" stroke-width="3"/>
+<text x="1056" y="112.56" font-size="30">按行或列互传</text>
+</g>
+<g id="cva6">
+<rect x="12" y="12" width="396" height="408" fill="#F8FAFC" stroke="#15191C" stroke-width="2.3"/>
+<text x="29" y="56" font-weight="700" font-size="35" text-anchor="start">CVA6</text>
+<rect x="34" y="77" width="352" height="119" fill="#E8F1FA" stroke="#15191C" stroke-width="2.2"/>
+<text x="210" y="148.82" font-size="35" font-weight="700">标量核</text>
+<rect x="34" y="278" width="224" height="116" fill="#FBF3E4" stroke="#15191C" stroke-width="2.3"/>
+<text x="146" y="318.62" font-size="33" font-weight="700">一级缓存</text>
+<path d="M34 336 L258 336" fill="none" stroke="#15191C" stroke-width="2"/>
+<path d="M146 336 L146 394" fill="none" stroke="#15191C" stroke-width="2"/>
+<text x="90" y="375.56" font-size="30">指令</text>
+<text x="202" y="375.56" font-size="30">数据</text>
+<path d="M146 197 L154.25 213.5 L137.75 213.5 Z" fill="#15191C"/>
+<path d="M146 277 L137.75 260.5 L154.25 260.5 Z" fill="#15191C"/>
+<path d="M146 211.5 L146 262.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<path d="M146 395 L154.25 411.5 L137.75 411.5 Z" fill="#15191C"/>
+<path d="M146 773 L137.75 756.5 L154.25 756.5 Z" fill="#15191C"/>
+<path d="M146 409.5 L146 758.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<text x="80" y="533.56" font-size="30">可缓存</text>
+</g>
+<g id="vlsu">
+<rect x="464" y="278" width="1184" height="82" fill="#FFFFFF" stroke="#15191C" stroke-width="2.2"/>
+<text x="1056" y="331.32" font-size="35" font-weight="700">VLSU　128 bit</text>
+<path d="M712 197 L720.25 213.5 L703.75 213.5 Z" fill="#15191C"/>
+<path d="M712 277 L703.75 260.5 L720.25 260.5 Z" fill="#15191C"/>
+<path d="M712 211.5 L712 262.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<path d="M1400 197 L1408.25 213.5 L1391.75 213.5 Z" fill="#15191C"/>
+<path d="M1400 277 L1391.75 260.5 L1408.25 260.5 Z" fill="#15191C"/>
+<path d="M1400 211.5 L1400 262.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<path d="M912 361 L920.25 377.5 L903.75 377.5 Z" fill="#15191C"/>
+<path d="M912 419 L903.75 402.5 L920.25 402.5 Z" fill="#15191C"/>
+<path d="M912 375.5 L912 404.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<path d="M1450 361 L1458.25 377.5 L1441.75 377.5 Z" fill="#15191C"/>
+<path d="M1450 773 L1441.75 756.5 L1458.25 756.5 Z" fill="#15191C"/>
+<path d="M1450 375.5 L1450 758.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<text x="1542" y="533.56" font-size="30">直访外存</text>
+</g>
+<g id="spm">
+<rect x="464" y="420" width="896" height="164" fill="#F8FAFC" stroke="#15191C" stroke-width="2.3"/>
+<text x="481" y="464" font-weight="700" font-size="34" text-anchor="start">Tile SPM　256 KiB</text>
+<rect x="486" y="486" width="852" height="76" fill="#FBF3E4" stroke="#15191C" stroke-width="2.2"/>
+<path d="M699 486 L699 562" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M912 486 L912 562" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<path d="M1125 486 L1125 562" fill="none" stroke="#15191C" stroke-width="1.8"/>
+<text x="592.5" y="534.91" font-size="31">Bank 0</text>
+<text x="805.5" y="534.91" font-size="31">Bank 1</text>
+<text x="1018.5" y="534.91" font-size="31">Bank 2</text>
+<text x="1231.5" y="534.91" font-size="31">Bank 3</text>
+<text x="1338" y="460.56" font-size="30" font-weight="400" text-anchor="end">4 × 64 KiB</text>
+<path d="M342 197 L350.25 213.5 L333.75 213.5 Z" fill="#15191C"/>
+<path d="M463 524 L446.5 532.25 L446.5 515.75 Z" fill="#15191C"/>
+<path d="M342 211.5 L342 524 L448.5 524" fill="none" stroke="#15191C" stroke-width="3"/>
+<text x="260" y="533.56" font-size="30">不可缓存</text>
+</g>
+<g id="dma">
+<path d="M912 585 L920.25 601.5 L903.75 601.5 Z" fill="#15191C"/>
+<path d="M912 641 L903.75 624.5 L920.25 624.5 Z" fill="#15191C"/>
+<path d="M912 599.5 L912 626.5" fill="none" stroke="#15191C" stroke-width="3"/>
+<rect x="620" y="642" width="584" height="76" fill="#FFFFFF" stroke="#15191C" stroke-width="2.2"/>
+<text x="912" y="691.97" font-size="34" font-weight="700">DMA　256 bit</text>
+<path d="M912 719 L920.25 735.5 L903.75 735.5 Z" fill="#15191C"/>
+<path d="M912 773 L903.75 756.5 L920.25 756.5 Z" fill="#15191C"/>
+<path d="M912 733.5 L912 758.5" fill="none" stroke="#15191C" stroke-width="3"/>
+</g>
+<g id="external-memory">
+<rect x="12" y="774" width="1636" height="82" fill="#F8FAFC" stroke="#15191C" stroke-width="2.2"/>
+<text x="830" y="827.32" font-size="35" font-weight="700">外部存储器</text>
+</g>
+</g>
+</svg>
